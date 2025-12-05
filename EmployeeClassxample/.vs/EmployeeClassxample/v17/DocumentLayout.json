@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\EmployeeClassxample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45668EAB-038F-47F1-B342-B75615D4D1BD}|EmployeeClassxample\\EmployeeClassxample.csproj|c:\\users\\pooja\\source\\repos\\employeeclassxample\\employeeclassxample\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45668EAB-038F-47F1-B342-B75615D4D1BD}|EmployeeClassxample\\EmployeeClassxample.csproj|solutionrelative:employeeclassxample\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45668EAB-038F-47F1-B342-B75615D4D1BD}|EmployeeClassxample\\EmployeeClassxample.csproj|c:\\users\\pooja\\source\\repos\\employeeclassxample\\employeeclassxample\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45668EAB-038F-47F1-B342-B75615D4D1BD}|EmployeeClassxample\\EmployeeClassxample.csproj|solutionrelative:employeeclassxample\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45668EAB-038F-47F1-B342-B75615D4D1BD}|EmployeeClassxample\\EmployeeClassxample.csproj|c:\\users\\pooja\\source\\repos\\employeeclassxample\\employeeclassxample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45668EAB-038F-47F1-B342-B75615D4D1BD}|EmployeeClassxample\\EmployeeClassxample.csproj|solutionrelative:employeeclassxample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Audit.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\EmployeeClassxample\\EmployeeClassxample\\Audit.cs",
+              "RelativeDocumentMoniker": "EmployeeClassxample\\Audit.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\EmployeeClassxample\\EmployeeClassxample\\Audit.cs",
+              "RelativeToolTip": "EmployeeClassxample\\Audit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T18:42:11.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\EmployeeClassxample\\EmployeeClassxample\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeClassxample\\Employee.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\EmployeeClassxample\\EmployeeClassxample\\Employee.cs",
+              "RelativeToolTip": "EmployeeClassxample\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T18:41:26.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\EmployeeClassxample\\EmployeeClassxample\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeClassxample\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\EmployeeClassxample\\EmployeeClassxample\\Program.cs",
+              "RelativeToolTip": "EmployeeClassxample\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T18:40:59.067Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

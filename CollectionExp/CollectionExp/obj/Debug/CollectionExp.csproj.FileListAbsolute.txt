@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\CollectionExp\CollectionExp\bin\Debug\CollectionExp.exe.config
+E:\DOT NET\Csharp\console\CollectionExp\CollectionExp\bin\Debug\CollectionExp.exe
+E:\DOT NET\Csharp\console\CollectionExp\CollectionExp\bin\Debug\CollectionExp.pdb
+E:\DOT NET\Csharp\console\CollectionExp\CollectionExp\obj\Debug\CollectionExp.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\CollectionExp\CollectionExp\obj\Debug\CollectionExp.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\CollectionExp\CollectionExp\obj\Debug\CollectionExp.exe
+E:\DOT NET\Csharp\console\CollectionExp\CollectionExp\obj\Debug\CollectionExp.pdb

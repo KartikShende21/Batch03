@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\compariosn\compariosn\obj\Debug\compariosn.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\compariosn\compariosn\obj\Debug\compariosn.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\compariosn\compariosn\bin\Debug\compariosn.exe.config
+D:\Dot Net\c#\console\Calculator\compariosn\compariosn\bin\Debug\compariosn.exe
+D:\Dot Net\c#\console\Calculator\compariosn\compariosn\bin\Debug\compariosn.pdb
+D:\Dot Net\c#\console\Calculator\compariosn\compariosn\obj\Debug\compariosn.exe
+D:\Dot Net\c#\console\Calculator\compariosn\compariosn\obj\Debug\compariosn.pdb

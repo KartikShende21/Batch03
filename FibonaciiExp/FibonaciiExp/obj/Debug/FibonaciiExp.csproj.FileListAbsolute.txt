@@ -1,0 +1,8 @@
+C:\Users\Pooja\source\repos\FibonaciiExp\FibonaciiExp\bin\Debug\FibonaciiExp.exe.config
+C:\Users\Pooja\source\repos\FibonaciiExp\FibonaciiExp\bin\Debug\FibonaciiExp.exe
+C:\Users\Pooja\source\repos\FibonaciiExp\FibonaciiExp\bin\Debug\FibonaciiExp.pdb
+C:\Users\Pooja\source\repos\FibonaciiExp\FibonaciiExp\obj\Debug\FibonaciiExp.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\FibonaciiExp\FibonaciiExp\obj\Debug\FibonaciiExp.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\FibonaciiExp\FibonaciiExp\obj\Debug\FibonaciiExp.exe
+C:\Users\Pooja\source\repos\FibonaciiExp\FibonaciiExp\obj\Debug\FibonaciiExp.pdb
+C:\Users\Pooja\source\repos\FibonaciiExp\FibonaciiExp\obj\Debug\FibonaciiExp.exe.config

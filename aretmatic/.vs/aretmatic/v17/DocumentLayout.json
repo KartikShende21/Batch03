@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\aretmatic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35863BF8-7A34-4A13-844D-D655E8A65892}|aretmatic\\arethmatic.csproj|c:\\users\\pooja\\source\\repos\\aretmatic\\aretmatic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35863BF8-7A34-4A13-844D-D655E8A65892}|aretmatic\\arethmatic.csproj|solutionrelative:aretmatic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\aretmatic\\aretmatic\\Program.cs",
+              "RelativeDocumentMoniker": "aretmatic\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\aretmatic\\aretmatic\\Program.cs",
+              "RelativeToolTip": "aretmatic\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T15:43:46.811Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\interfaceinheritance\interfaceinheritance\obj\Debug\interfaceinheritance.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\interfaceinheritance\interfaceinheritance\obj\Debug\interfaceinheritance.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\interfaceinheritance\interfaceinheritance\bin\Debug\interfaceinheritance.exe.config
+C:\Users\Pooja\source\repos\interfaceinheritance\interfaceinheritance\bin\Debug\interfaceinheritance.exe
+C:\Users\Pooja\source\repos\interfaceinheritance\interfaceinheritance\bin\Debug\interfaceinheritance.pdb
+C:\Users\Pooja\source\repos\interfaceinheritance\interfaceinheritance\obj\Debug\interfaceinheritance.exe
+C:\Users\Pooja\source\repos\interfaceinheritance\interfaceinheritance\obj\Debug\interfaceinheritance.pdb

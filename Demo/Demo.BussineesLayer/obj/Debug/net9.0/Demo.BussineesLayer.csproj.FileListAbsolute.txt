@@ -1,0 +1,11 @@
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\bin\Debug\net9.0\Demo.BussineesLayer.deps.json
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\bin\Debug\net9.0\Demo.BussineesLayer.dll
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\bin\Debug\net9.0\Demo.BussineesLayer.pdb
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\obj\Debug\net9.0\Demo.BussineesLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\obj\Debug\net9.0\Demo.BussineesLayer.AssemblyInfoInputs.cache
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\obj\Debug\net9.0\Demo.BussineesLayer.AssemblyInfo.cs
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\obj\Debug\net9.0\Demo.BussineesLayer.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\obj\Debug\net9.0\Demo.BussineesLayer.dll
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\obj\Debug\net9.0\refint\Demo.BussineesLayer.dll
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\obj\Debug\net9.0\Demo.BussineesLayer.pdb
+C:\Users\Pooja\source\repos\Demo\Demo.BussineesLayer\obj\Debug\net9.0\ref\Demo.BussineesLayer.dll

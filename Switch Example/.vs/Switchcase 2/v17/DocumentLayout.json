@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET\\c#\\Console\\Switchcase 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F21B91-BFFD-4671-B083-BA33A5574FF9}|Switchcase 2\\Switchcase 2.csproj|d:\\.net\\c#\\console\\switchcase 2\\switchcase 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F21B91-BFFD-4671-B083-BA33A5574FF9}|Switchcase 2\\Switchcase 2.csproj|solutionrelative:switchcase 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.NET\\c#\\Console\\Switchcase 2\\Switchcase 2\\Program.cs",
+              "RelativeDocumentMoniker": "Switchcase 2\\Program.cs",
+              "ToolTip": "D:\\.NET\\c#\\Console\\Switchcase 2\\Switchcase 2\\Program.cs",
+              "RelativeToolTip": "Switchcase 2\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T13:15:02.753Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

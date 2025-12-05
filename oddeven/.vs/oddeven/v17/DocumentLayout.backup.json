@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\oddeven\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{607E7E4F-3A35-4A11-AE89-ACAC86855A4D}|oddeven\\oddeven.csproj|c:\\users\\pooja\\source\\repos\\oddeven\\oddeven\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{607E7E4F-3A35-4A11-AE89-ACAC86855A4D}|oddeven\\oddeven.csproj|solutionrelative:oddeven\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\oddeven\\oddeven\\Program.cs",
+              "RelativeDocumentMoniker": "oddeven\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\oddeven\\oddeven\\Program.cs",
+              "RelativeToolTip": "oddeven\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T09:21:44.992Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

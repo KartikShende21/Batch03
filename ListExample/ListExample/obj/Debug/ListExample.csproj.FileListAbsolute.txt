@@ -1,0 +1,6 @@
+E:\DOT NET\Csharp\console\ListExample\ListExample\bin\Debug\ListExample.dll
+E:\DOT NET\Csharp\console\ListExample\ListExample\bin\Debug\ListExample.pdb
+E:\DOT NET\Csharp\console\ListExample\ListExample\obj\Debug\ListExample.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\ListExample\ListExample\obj\Debug\ListExample.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\ListExample\ListExample\obj\Debug\ListExample.dll
+E:\DOT NET\Csharp\console\ListExample\ListExample\obj\Debug\ListExample.pdb

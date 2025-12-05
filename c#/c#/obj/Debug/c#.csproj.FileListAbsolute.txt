@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\c#\c#\bin\Debug\c#.exe.config
+E:\DOT NET\Csharp\console\c#\c#\bin\Debug\c#.exe
+E:\DOT NET\Csharp\console\c#\c#\bin\Debug\c#.pdb
+E:\DOT NET\Csharp\console\c#\c#\obj\Debug\c#.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\c#\c#\obj\Debug\c#.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\c#\c#\obj\Debug\c#.exe
+E:\DOT NET\Csharp\console\c#\c#\obj\Debug\c#.pdb

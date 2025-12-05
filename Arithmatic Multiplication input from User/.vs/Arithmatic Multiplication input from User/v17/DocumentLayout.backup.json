@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\Arithmatic Multiplication input from User\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AEB3DA8-FBC4-4B40-A052-6E3BE4D80C0A}|Arithmatic Multiplication input from User\\Arithmatic Multiplication input from User.csproj|c:\\users\\pooja\\source\\repos\\arithmatic multiplication input from user\\arithmatic multiplication input from user\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AEB3DA8-FBC4-4B40-A052-6E3BE4D80C0A}|Arithmatic Multiplication input from User\\Arithmatic Multiplication input from User.csproj|solutionrelative:arithmatic multiplication input from user\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Arithmatic Multiplication input from User\\Arithmatic Multiplication input from User\\Program.cs",
+              "RelativeDocumentMoniker": "Arithmatic Multiplication input from User\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Arithmatic Multiplication input from User\\Arithmatic Multiplication input from User\\Program.cs",
+              "RelativeToolTip": "Arithmatic Multiplication input from User\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T15:04:37.632Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

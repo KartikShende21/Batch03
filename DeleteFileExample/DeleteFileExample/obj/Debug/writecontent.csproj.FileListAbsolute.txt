@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\deletefileexample\deletefileexample\bin\Debug\deletefileexample.exe.config
+D:\Dot Net\c#\console\Calculator\deletefileexample\deletefileexample\bin\Debug\deletefileexample.exe
+D:\Dot Net\c#\console\Calculator\deletefileexample\deletefileexample\bin\Debug\deletefileexample.pdb
+D:\Dot Net\c#\console\Calculator\deletefileexample\deletefileexample\obj\Debug\writecontent.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\deletefileexample\deletefileexample\obj\Debug\writecontent.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\deletefileexample\deletefileexample\obj\Debug\deletefileexample.exe
+D:\Dot Net\c#\console\Calculator\deletefileexample\deletefileexample\obj\Debug\deletefileexample.pdb

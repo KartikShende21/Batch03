@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\assigmentOprator1\assigmentOprator1\bin\Debug\assigmentOprator1.exe.config
+C:\Users\Pooja\source\repos\assigmentOprator1\assigmentOprator1\bin\Debug\assigmentOprator1.exe
+C:\Users\Pooja\source\repos\assigmentOprator1\assigmentOprator1\bin\Debug\assigmentOprator1.pdb
+C:\Users\Pooja\source\repos\assigmentOprator1\assigmentOprator1\obj\Debug\assigmentOprator1.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\assigmentOprator1\assigmentOprator1\obj\Debug\assigmentOprator1.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\assigmentOprator1\assigmentOprator1\obj\Debug\assigmentOprator1.exe
+C:\Users\Pooja\source\repos\assigmentOprator1\assigmentOprator1\obj\Debug\assigmentOprator1.pdb

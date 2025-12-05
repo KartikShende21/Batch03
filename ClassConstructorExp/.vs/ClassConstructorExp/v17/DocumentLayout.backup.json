@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\ClassConstructorExp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD56E53A-4B8E-4FC4-BC42-CD51E58B2401}|ClassConstructorExp\\ClassConstructorExp.csproj|e:\\dot net\\csharp\\console\\classconstructorexp\\classconstructorexp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD56E53A-4B8E-4FC4-BC42-CD51E58B2401}|ClassConstructorExp\\ClassConstructorExp.csproj|solutionrelative:classconstructorexp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\ClassConstructorExp\\ClassConstructorExp\\Program.cs",
+              "RelativeDocumentMoniker": "ClassConstructorExp\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\ClassConstructorExp\\ClassConstructorExp\\Program.cs",
+              "RelativeToolTip": "ClassConstructorExp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T20:04:05.133Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

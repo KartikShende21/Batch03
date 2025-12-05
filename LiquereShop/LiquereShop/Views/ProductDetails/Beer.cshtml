@@ -1,0 +1,289 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beer Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color:#fff;
+            color: #333;
+        }
+
+        .beer-table-container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #6b4e2d;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        thead {
+            background-color: #6b4e2d;
+            color: #fff;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            font-size: 16px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tbody tr:hover {
+            background-color: #e9ecef;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        .measurements {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+            .measurements li {
+                margin-bottom: 5px;
+            }
+
+        .add-to-cart {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+            .add-to-cart:hover {
+                background-color: #8b0000;
+            }
+    </style>
+</head>
+<body>
+    <div class="beer-table-container">
+        <h1>Beer Brands</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Sr. No.</th>
+                    <th>Brand Name</th>
+                    <th>Price</th>
+                    <th>Available Measurements</th>
+                   
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Corona</td>
+                    <td class="price">$49.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Corona" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Corona" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Corona" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Budweiser</td>
+                    <td class="price">$34.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Budweiser" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Budweiser" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Budweiser" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                   
+
+                </tr>
+
+
+                <tr>
+                    <td>3</td>
+                    <td>Carlsberg</td>
+                    <td class="price">$69.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Carlsberg" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Carlsberg" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Carlsberg" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                    
+
+                </tr>
+
+
+                <tr>
+                    <td>4</td>
+                    <td>Kingfisher</td>
+                    <td class="price">$69.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Kingfisher" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Kingfisher" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Kingfisher" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                   
+
+                </tr>
+
+
+                <tr>
+                    <td>5</td>
+                    <td>Haywards</td>
+                    <td class="price">$69.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Haywards" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Haywards" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Haywards" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                   
+
+				</tr>
+
+
+                <tr>
+                    <td>6</td>
+                    <td>Tuborg</td>
+                    <td class="price">$69.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Tuborg" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Tuborg" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Tuborg" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+
+
+                </tr>
+
+
+                <tr>
+                    <td>7</td>
+                    <td>Bira</td>
+                    <td class="price">$69.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Bira" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Bira" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Bira" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                  
+
+                </tr>
+
+
+                <tr>
+                    <td>8</td>
+                    <td>Heineken</td>
+                    <td class="price">$69.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Heineken" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Heineken" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Heineken" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                  
+
+                </tr>
+
+
+                <tr>
+                    <td>9</td>
+                    <td>White Owl</td>
+                    <td class="price">$69.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="White Owl" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="White Owl" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="White Owl" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                    
+
+                </tr>
+
+
+                <tr>
+                    <td>10</td>
+                    <td>London Pilsner</td>
+                    <td class="price">$69.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="London Pilsner" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="London Pilsner" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="London Pilsner" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+
+                </tr>
+
+                <tr>
+                    <td>11</td>
+                    <td>Foster's</td>
+                    <td class="price">$69.99</td>
+                   <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Foster's" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Foster's" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Foster's" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+
+                        </ul>
+                    </td>
+                   
+
+                </tr>
+            </tbody>
+        </table>
+    </div>
+   
+</body>
+</html>

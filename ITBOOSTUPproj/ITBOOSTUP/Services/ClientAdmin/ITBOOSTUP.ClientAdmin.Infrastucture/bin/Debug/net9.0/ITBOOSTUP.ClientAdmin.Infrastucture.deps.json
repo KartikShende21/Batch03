@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ITBOOSTUP.ClientAdmin.Infrastucture/1.0.0": {
+        "runtime": {
+          "ITBOOSTUP.ClientAdmin.Infrastucture.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ITBOOSTUP.ClientAdmin.Infrastucture/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\SealedClass\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31C060E2-6F3F-461D-8E43-377E79892820}|SealedClass\\SealedClass.csproj|e:\\dot net\\csharp\\console\\sealedclass\\sealedclass\\acoountinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31C060E2-6F3F-461D-8E43-377E79892820}|SealedClass\\SealedClass.csproj|solutionrelative:sealedclass\\acoountinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31C060E2-6F3F-461D-8E43-377E79892820}|SealedClass\\SealedClass.csproj|E:\\DOT NET\\Csharp\\console\\SealedClass\\sealedclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31C060E2-6F3F-461D-8E43-377E79892820}|SealedClass\\SealedClass.csproj|solutionrelative:sealedclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31C060E2-6F3F-461D-8E43-377E79892820}|SealedClass\\SealedClass.csproj|E:\\DOT NET\\Csharp\\console\\SealedClass\\sealedclass\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31C060E2-6F3F-461D-8E43-377E79892820}|SealedClass\\SealedClass.csproj|solutionrelative:sealedclass\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\SealedClass\\SealedClass\\Employee.cs",
+              "RelativeDocumentMoniker": "SealedClass\\Employee.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\SealedClass\\SealedClass\\Employee.cs",
+              "RelativeToolTip": "SealedClass\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:10:58.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AcoountInformation.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\SealedClass\\SealedClass\\AcoountInformation.cs",
+              "RelativeDocumentMoniker": "SealedClass\\AcoountInformation.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\SealedClass\\SealedClass\\AcoountInformation.cs",
+              "RelativeToolTip": "SealedClass\\AcoountInformation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:09:29.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\SealedClass\\SealedClass\\Program.cs",
+              "RelativeDocumentMoniker": "SealedClass\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\SealedClass\\SealedClass\\Program.cs",
+              "RelativeToolTip": "SealedClass\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:09:00.53Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

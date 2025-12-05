@@ -1,0 +1,10 @@
+D:\Dot Net\c#\console\Calculator\bank\bank\obj\Debug\bank.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\bank\bank\obj\Debug\bank.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\bank\bank\bin\Debug\bank.exe.config
+D:\Dot Net\c#\console\Calculator\bank\bank\bin\Debug\bank.exe
+D:\Dot Net\c#\console\Calculator\bank\bank\bin\Debug\bank.pdb
+D:\Dot Net\c#\console\Calculator\bank\bank\bin\Debug\Bankdeatails.dll
+D:\Dot Net\c#\console\Calculator\bank\bank\bin\Debug\Bankdeatails.pdb
+D:\Dot Net\c#\console\Calculator\bank\bank\obj\Debug\bank.csproj.Up2Date
+D:\Dot Net\c#\console\Calculator\bank\bank\obj\Debug\bank.exe
+D:\Dot Net\c#\console\Calculator\bank\bank\obj\Debug\bank.pdb

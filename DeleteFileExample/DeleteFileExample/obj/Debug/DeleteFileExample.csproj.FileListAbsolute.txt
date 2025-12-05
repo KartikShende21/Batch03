@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\DeleteFileExample\DeleteFileExample\bin\Debug\DeleteFileExample.exe.config
+E:\DOT NET\Csharp\console\DeleteFileExample\DeleteFileExample\bin\Debug\DeleteFileExample.exe
+E:\DOT NET\Csharp\console\DeleteFileExample\DeleteFileExample\bin\Debug\DeleteFileExample.pdb
+E:\DOT NET\Csharp\console\DeleteFileExample\DeleteFileExample\obj\Debug\DeleteFileExample.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\DeleteFileExample\DeleteFileExample\obj\Debug\DeleteFileExample.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\DeleteFileExample\DeleteFileExample\obj\Debug\DeleteFileExample.exe
+E:\DOT NET\Csharp\console\DeleteFileExample\DeleteFileExample\obj\Debug\DeleteFileExample.pdb

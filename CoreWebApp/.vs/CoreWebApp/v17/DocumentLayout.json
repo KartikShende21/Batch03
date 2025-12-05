@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|c:\\users\\pooja\\source\\repos\\corewebapp\\corewebapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|solutionrelative:corewebapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|c:\\users\\pooja\\source\\repos\\corewebapp\\corewebapp\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|solutionrelative:corewebapp\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|c:\\users\\pooja\\source\\repos\\corewebapp\\corewebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|solutionrelative:corewebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|c:\\users\\pooja\\source\\repos\\corewebapp\\corewebapp\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|solutionrelative:corewebapp\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|c:\\users\\pooja\\source\\repos\\corewebapp\\corewebapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B526C-A5F6-4FE7-A784-0FC8B2344F42}|CoreWebApp\\CoreWebApp.csproj|solutionrelative:corewebapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "CoreWebApp\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "CoreWebApp\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T10:18:27.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "CoreWebApp\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "CoreWebApp\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:17:17.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CoreWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CoreWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABAAAAAANDMzMzMLwA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T10:11:52.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "CoreWebApp\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "CoreWebApp\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T10:10:38.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CoreWebApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\CoreWebApp\\CoreWebApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CoreWebApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA4AAAAAMzMzMzPzvxoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:04:52.8Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

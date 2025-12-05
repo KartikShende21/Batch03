@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\InheritanceExample\InheritanceExample\bin\Debug\InheritanceExample.exe.config
+C:\Users\Pooja\source\repos\InheritanceExample\InheritanceExample\bin\Debug\InheritanceExample.exe
+C:\Users\Pooja\source\repos\InheritanceExample\InheritanceExample\bin\Debug\InheritanceExample.pdb
+C:\Users\Pooja\source\repos\InheritanceExample\InheritanceExample\obj\Debug\InheritanceExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\InheritanceExample\InheritanceExample\obj\Debug\InheritanceExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\InheritanceExample\InheritanceExample\obj\Debug\InheritanceExample.exe
+C:\Users\Pooja\source\repos\InheritanceExample\InheritanceExample\obj\Debug\InheritanceExample.pdb

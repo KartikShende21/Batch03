@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Opps\Opps\bin\Debug\Opps.exe.config
+E:\DOT NET\Csharp\console\Opps\Opps\bin\Debug\Opps.exe
+E:\DOT NET\Csharp\console\Opps\Opps\bin\Debug\Opps.pdb
+E:\DOT NET\Csharp\console\Opps\Opps\obj\Debug\Opps.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Opps\Opps\obj\Debug\Opps.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Opps\Opps\obj\Debug\Opps.exe
+E:\DOT NET\Csharp\console\Opps\Opps\obj\Debug\Opps.pdb

@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\queeExample\queeExample\bin\Debug\queeExample.exe.config
+C:\Users\Pooja\source\repos\queeExample\queeExample\bin\Debug\queeExample.exe
+C:\Users\Pooja\source\repos\queeExample\queeExample\bin\Debug\queeExample.pdb
+C:\Users\Pooja\source\repos\queeExample\queeExample\obj\Debug\queeExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\queeExample\queeExample\obj\Debug\queeExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\queeExample\queeExample\obj\Debug\queeExample.exe
+C:\Users\Pooja\source\repos\queeExample\queeExample\obj\Debug\queeExample.pdb

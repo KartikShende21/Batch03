@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\Delatefilleexample\Delatefilleexample\bin\Debug\Delatefilleexample.exe.config
+C:\Users\Pooja\source\repos\Delatefilleexample\Delatefilleexample\bin\Debug\Delatefilleexample.exe
+C:\Users\Pooja\source\repos\Delatefilleexample\Delatefilleexample\bin\Debug\Delatefilleexample.pdb
+C:\Users\Pooja\source\repos\Delatefilleexample\Delatefilleexample\obj\Debug\Delatefilleexample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\Delatefilleexample\Delatefilleexample\obj\Debug\Delatefilleexample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Delatefilleexample\Delatefilleexample\obj\Debug\Delatefilleexample.exe
+C:\Users\Pooja\source\repos\Delatefilleexample\Delatefilleexample\obj\Debug\Delatefilleexample.pdb

@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\LibraryExample\LibraryExample\bin\Debug\LibraryExample.exe.config
+E:\DOT NET\Csharp\console\LibraryExample\LibraryExample\bin\Debug\LibraryExample.exe
+E:\DOT NET\Csharp\console\LibraryExample\LibraryExample\bin\Debug\LibraryExample.pdb
+E:\DOT NET\Csharp\console\LibraryExample\LibraryExample\obj\Debug\LibraryExample.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\LibraryExample\LibraryExample\obj\Debug\LibraryExample.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\LibraryExample\LibraryExample\obj\Debug\LibraryExample.exe
+E:\DOT NET\Csharp\console\LibraryExample\LibraryExample\obj\Debug\LibraryExample.pdb

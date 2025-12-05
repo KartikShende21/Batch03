@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\Array Reverse exp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0305ED5C-5D13-485E-BC31-AB35700E9CF3}|Array Reverse exp\\Array Reverse exp.csproj|c:\\users\\pooja\\source\\repos\\array reverse exp\\array reverse exp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0305ED5C-5D13-485E-BC31-AB35700E9CF3}|Array Reverse exp\\Array Reverse exp.csproj|solutionrelative:array reverse exp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Array Reverse exp\\Array Reverse exp\\Program.cs",
+              "RelativeDocumentMoniker": "Array Reverse exp\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Array Reverse exp\\Array Reverse exp\\Program.cs",
+              "RelativeToolTip": "Array Reverse exp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T17:36:14.446Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

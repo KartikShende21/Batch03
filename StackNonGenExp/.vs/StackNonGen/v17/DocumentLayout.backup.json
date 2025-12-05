@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET\\c#\\Console\\StackNonGen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF5A69B5-2D0B-48BA-87EF-00744CB372BA}|StackNonGen\\StackNonGen.csproj|d:\\.net\\c#\\console\\stacknongen\\stacknongen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF5A69B5-2D0B-48BA-87EF-00744CB372BA}|StackNonGen\\StackNonGen.csproj|solutionrelative:stacknongen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.NET\\c#\\Console\\StackNonGen\\StackNonGen\\Program.cs",
+              "RelativeDocumentMoniker": "StackNonGen\\Program.cs",
+              "ToolTip": "D:\\.NET\\c#\\Console\\StackNonGen\\StackNonGen\\Program.cs",
+              "RelativeToolTip": "StackNonGen\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T09:00:17.469Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

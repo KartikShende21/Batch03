@@ -1,0 +1,15 @@
+E:\DOT NET\Csharp\console\FileExample\FileExample\bin\Debug\FileExample.exe.config
+E:\DOT NET\Csharp\console\FileExample\FileExample\bin\Debug\FileExample.exe
+E:\DOT NET\Csharp\console\FileExample\FileExample\bin\Debug\FileExample.pdb
+E:\DOT NET\Csharp\console\FileExample\FileExample\obj\Debug\FileExample.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\FileExample\FileExample\obj\Debug\FileExample.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\FileExample\FileExample\obj\Debug\FileExample.exe
+E:\DOT NET\Csharp\console\FileExample\FileExample\obj\Debug\FileExample.pdb
+C:\Users\Pooja\source\repos\FileExample\FileExample\bin\Debug\FileExample.exe.config
+C:\Users\Pooja\source\repos\FileExample\FileExample\bin\Debug\FileExample.exe
+C:\Users\Pooja\source\repos\FileExample\FileExample\bin\Debug\FileExample.pdb
+C:\Users\Pooja\source\repos\FileExample\FileExample\obj\Debug\FileExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\FileExample\FileExample\obj\Debug\FileExample.exe.config
+C:\Users\Pooja\source\repos\FileExample\FileExample\obj\Debug\FileExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\FileExample\FileExample\obj\Debug\FileExample.exe
+C:\Users\Pooja\source\repos\FileExample\FileExample\obj\Debug\FileExample.pdb

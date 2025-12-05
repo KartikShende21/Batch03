@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\assignoprator\assignoprator\bin\Debug\assignoprator.exe.config
+C:\Users\Pooja\source\repos\assignoprator\assignoprator\bin\Debug\assignoprator.exe
+C:\Users\Pooja\source\repos\assignoprator\assignoprator\bin\Debug\assignoprator.pdb
+C:\Users\Pooja\source\repos\assignoprator\assignoprator\obj\Debug\assignoprator.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\assignoprator\assignoprator\obj\Debug\assignoprator.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\assignoprator\assignoprator\obj\Debug\assignoprator.exe
+C:\Users\Pooja\source\repos\assignoprator\assignoprator\obj\Debug\assignoprator.pdb

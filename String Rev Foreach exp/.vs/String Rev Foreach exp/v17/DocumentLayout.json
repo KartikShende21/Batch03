@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\String Rev Foreach exp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A45E6FC5-3519-45E3-A0EC-F19443226784}|String Rev Foreach exp\\String Rev Foreach exp.csproj|c:\\users\\pooja\\source\\repos\\string rev foreach exp\\string rev foreach exp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45E6FC5-3519-45E3-A0EC-F19443226784}|String Rev Foreach exp\\String Rev Foreach exp.csproj|solutionrelative:string rev foreach exp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\String Rev Foreach exp\\String Rev Foreach exp\\Program.cs",
+              "RelativeDocumentMoniker": "String Rev Foreach exp\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\String Rev Foreach exp\\String Rev Foreach exp\\Program.cs",
+              "RelativeToolTip": "String Rev Foreach exp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T17:44:11.389Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

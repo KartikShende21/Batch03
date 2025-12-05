@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Encapsulation\Encapsulation\bin\Debug\Encapsulation.exe.config
+E:\DOT NET\Csharp\console\Encapsulation\Encapsulation\bin\Debug\Encapsulation.exe
+E:\DOT NET\Csharp\console\Encapsulation\Encapsulation\bin\Debug\Encapsulation.pdb
+E:\DOT NET\Csharp\console\Encapsulation\Encapsulation\obj\Debug\Encapsulation.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Encapsulation\Encapsulation\obj\Debug\Encapsulation.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Encapsulation\Encapsulation\obj\Debug\Encapsulation.exe
+E:\DOT NET\Csharp\console\Encapsulation\Encapsulation\obj\Debug\Encapsulation.pdb

@@ -1,0 +1,7 @@
+D:\.NET\c#\Console\Stack non gen 1\Stack non gen 1\bin\Debug\Stack non gen 1.exe.config
+D:\.NET\c#\Console\Stack non gen 1\Stack non gen 1\bin\Debug\Stack non gen 1.exe
+D:\.NET\c#\Console\Stack non gen 1\Stack non gen 1\bin\Debug\Stack non gen 1.pdb
+D:\.NET\c#\Console\Stack non gen 1\Stack non gen 1\obj\Debug\Stack non gen 1.csproj.AssemblyReference.cache
+D:\.NET\c#\Console\Stack non gen 1\Stack non gen 1\obj\Debug\Stack non gen 1.csproj.CoreCompileInputs.cache
+D:\.NET\c#\Console\Stack non gen 1\Stack non gen 1\obj\Debug\Stack non gen 1.exe
+D:\.NET\c#\Console\Stack non gen 1\Stack non gen 1\obj\Debug\Stack non gen 1.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET\\c#\\Console\\SortedListt(non gen.)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5410308-A709-4F65-AC9F-CA010A3C1071}|SortedListt(non gen.)\\SortedListt(non gen.).csproj|d:\\.net\\c#\\console\\sortedlistt(non gen.)\\sortedlistt(non gen.)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5410308-A709-4F65-AC9F-CA010A3C1071}|SortedListt(non gen.)\\SortedListt(non gen.).csproj|solutionrelative:sortedlistt(non gen.)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.NET\\c#\\Console\\SortedListt(non gen.)\\SortedListt(non gen.)\\Program.cs",
+              "RelativeDocumentMoniker": "SortedListt(non gen.)\\Program.cs",
+              "ToolTip": "D:\\.NET\\c#\\Console\\SortedListt(non gen.)\\SortedListt(non gen.)\\Program.cs",
+              "RelativeToolTip": "SortedListt(non gen.)\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T08:47:01.004Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

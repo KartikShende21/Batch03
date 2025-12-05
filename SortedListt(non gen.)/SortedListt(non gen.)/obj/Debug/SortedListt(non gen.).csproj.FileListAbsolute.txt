@@ -1,0 +1,7 @@
+D:\.NET\c#\Console\SortedListt(non gen.)\SortedListt(non gen.)\bin\Debug\SortedListt(non gen.).exe.config
+D:\.NET\c#\Console\SortedListt(non gen.)\SortedListt(non gen.)\bin\Debug\SortedListt(non gen.).exe
+D:\.NET\c#\Console\SortedListt(non gen.)\SortedListt(non gen.)\bin\Debug\SortedListt(non gen.).pdb
+D:\.NET\c#\Console\SortedListt(non gen.)\SortedListt(non gen.)\obj\Debug\SortedListt(non gen.).csproj.AssemblyReference.cache
+D:\.NET\c#\Console\SortedListt(non gen.)\SortedListt(non gen.)\obj\Debug\SortedListt(non gen.).csproj.CoreCompileInputs.cache
+D:\.NET\c#\Console\SortedListt(non gen.)\SortedListt(non gen.)\obj\Debug\SortedListt(non gen.).exe
+D:\.NET\c#\Console\SortedListt(non gen.)\SortedListt(non gen.)\obj\Debug\SortedListt(non gen.).pdb

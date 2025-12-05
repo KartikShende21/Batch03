@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Jp5HRGPRTgjWM32mUIPDstl7cWk6R1JTmZof8U8phNc=",
+  "Source": "ITBOOSTUP.ClientAdmin.Api",
+  "BasePath": "_content/ITBOOSTUP.ClientAdmin.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

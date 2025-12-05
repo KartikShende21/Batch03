@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Dataread\Dataread\bin\Debug\Dataread.exe.config
+E:\DOT NET\Csharp\console\Dataread\Dataread\bin\Debug\Dataread.exe
+E:\DOT NET\Csharp\console\Dataread\Dataread\bin\Debug\Dataread.pdb
+E:\DOT NET\Csharp\console\Dataread\Dataread\obj\Debug\Dataread.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Dataread\Dataread\obj\Debug\Dataread.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Dataread\Dataread\obj\Debug\Dataread.exe
+E:\DOT NET\Csharp\console\Dataread\Dataread\obj\Debug\Dataread.pdb

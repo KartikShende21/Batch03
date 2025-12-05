@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot Net\\c#\\console\\Calculator\\getfiless\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E17E29-5122-4DF4-A34C-646B35103ACE}|getfiless\\getfiless.csproj|d:\\dot net\\c#\\console\\calculator\\getfiless\\getfiless\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E17E29-5122-4DF4-A34C-646B35103ACE}|getfiless\\getfiless.csproj|solutionrelative:getfiless\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\getfiless\\getfiless\\Program.cs",
+              "RelativeDocumentMoniker": "getfiless\\Program.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\getfiless\\getfiless\\Program.cs",
+              "RelativeToolTip": "getfiless\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-21T09:00:34.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

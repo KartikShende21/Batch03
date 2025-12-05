@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\list2\list2\bin\Debug\list2.exe.config
+C:\Users\Pooja\source\repos\list2\list2\bin\Debug\list2.exe
+C:\Users\Pooja\source\repos\list2\list2\bin\Debug\list2.pdb
+C:\Users\Pooja\source\repos\list2\list2\obj\Debug\list2.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\list2\list2\obj\Debug\list2.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\list2\list2\obj\Debug\list2.exe
+C:\Users\Pooja\source\repos\list2\list2\obj\Debug\list2.pdb

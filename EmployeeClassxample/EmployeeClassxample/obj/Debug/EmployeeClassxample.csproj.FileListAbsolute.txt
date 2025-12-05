@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\EmployeeClassxample\EmployeeClassxample\bin\Debug\EmployeeClassxample.exe.config
+C:\Users\Pooja\source\repos\EmployeeClassxample\EmployeeClassxample\bin\Debug\EmployeeClassxample.exe
+C:\Users\Pooja\source\repos\EmployeeClassxample\EmployeeClassxample\bin\Debug\EmployeeClassxample.pdb
+C:\Users\Pooja\source\repos\EmployeeClassxample\EmployeeClassxample\obj\Debug\EmployeeClassxample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\EmployeeClassxample\EmployeeClassxample\obj\Debug\EmployeeClassxample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\EmployeeClassxample\EmployeeClassxample\obj\Debug\EmployeeClassxample.exe
+C:\Users\Pooja\source\repos\EmployeeClassxample\EmployeeClassxample\obj\Debug\EmployeeClassxample.pdb

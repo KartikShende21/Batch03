@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Company\Company\bin\Debug\Company.exe.config
+E:\DOT NET\Csharp\console\Company\Company\bin\Debug\Company.exe
+E:\DOT NET\Csharp\console\Company\Company\bin\Debug\Company.pdb
+E:\DOT NET\Csharp\console\Company\Company\obj\Debug\Company.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Company\Company\obj\Debug\Company.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Company\Company\obj\Debug\Company.exe
+E:\DOT NET\Csharp\console\Company\Company\obj\Debug\Company.pdb

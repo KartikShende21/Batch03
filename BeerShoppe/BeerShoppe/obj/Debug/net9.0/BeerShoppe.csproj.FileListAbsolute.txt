@@ -1,0 +1,8 @@
+C:\Users\Pooja\source\repos\BeerShoppe\BeerShoppe\obj\Debug\net9.0\BeerShoppe.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\BeerShoppe\BeerShoppe\obj\Debug\net9.0\BeerShoppe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\source\repos\BeerShoppe\BeerShoppe\obj\Debug\net9.0\BeerShoppe.AssemblyInfoInputs.cache
+C:\Users\Pooja\source\repos\BeerShoppe\BeerShoppe\obj\Debug\net9.0\BeerShoppe.AssemblyInfo.cs
+C:\Users\Pooja\source\repos\BeerShoppe\BeerShoppe\obj\Debug\net9.0\BeerShoppe.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\BeerShoppe\BeerShoppe\obj\Debug\net9.0\BeerShoppe.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Pooja\source\repos\BeerShoppe\BeerShoppe\obj\Debug\net9.0\BeerShoppe.RazorAssemblyInfo.cache
+C:\Users\Pooja\source\repos\BeerShoppe\BeerShoppe\obj\Debug\net9.0\BeerShoppe.RazorAssemblyInfo.cs

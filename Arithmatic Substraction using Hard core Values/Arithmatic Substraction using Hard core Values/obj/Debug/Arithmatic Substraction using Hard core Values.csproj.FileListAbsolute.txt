@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Arithmatic Substraction using Hard core Values\Arithmatic Substraction using Hard core Values\bin\Debug\Arithmatic Substraction using Hard core Values.exe.config
+E:\DOT NET\Csharp\console\Arithmatic Substraction using Hard core Values\Arithmatic Substraction using Hard core Values\bin\Debug\Arithmatic Substraction using Hard core Values.exe
+E:\DOT NET\Csharp\console\Arithmatic Substraction using Hard core Values\Arithmatic Substraction using Hard core Values\bin\Debug\Arithmatic Substraction using Hard core Values.pdb
+E:\DOT NET\Csharp\console\Arithmatic Substraction using Hard core Values\Arithmatic Substraction using Hard core Values\obj\Debug\Arithmatic Substraction using Hard core Values.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Arithmatic Substraction using Hard core Values\Arithmatic Substraction using Hard core Values\obj\Debug\Arithmatic Substraction using Hard core Values.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Arithmatic Substraction using Hard core Values\Arithmatic Substraction using Hard core Values\obj\Debug\Arithmatic Substraction using Hard core Values.exe
+E:\DOT NET\Csharp\console\Arithmatic Substraction using Hard core Values\Arithmatic Substraction using Hard core Values\obj\Debug\Arithmatic Substraction using Hard core Values.pdb

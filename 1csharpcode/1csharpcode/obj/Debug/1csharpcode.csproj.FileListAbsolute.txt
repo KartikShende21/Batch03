@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\1csharpcode\1csharpcode\bin\Debug\1csharpcode.exe.config
+C:\Users\Pooja\source\repos\1csharpcode\1csharpcode\bin\Debug\1csharpcode.exe
+C:\Users\Pooja\source\repos\1csharpcode\1csharpcode\bin\Debug\1csharpcode.pdb
+C:\Users\Pooja\source\repos\1csharpcode\1csharpcode\obj\Debug\1csharpcode.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\1csharpcode\1csharpcode\obj\Debug\1csharpcode.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\1csharpcode\1csharpcode\obj\Debug\1csharpcode.exe
+C:\Users\Pooja\source\repos\1csharpcode\1csharpcode\obj\Debug\1csharpcode.pdb

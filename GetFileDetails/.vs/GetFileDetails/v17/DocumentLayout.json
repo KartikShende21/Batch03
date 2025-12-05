@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\GetFileDetails\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD707359-47A4-4E9D-99FB-11FD4FEE118B}|GetFileDetails\\GetFileDetails.csproj|e:\\dot net\\csharp\\console\\getfiledetails\\getfiledetails\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD707359-47A4-4E9D-99FB-11FD4FEE118B}|GetFileDetails\\GetFileDetails.csproj|solutionrelative:getfiledetails\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\GetFileDetails\\GetFileDetails\\Program.cs",
+              "RelativeDocumentMoniker": "GetFileDetails\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\GetFileDetails\\GetFileDetails\\Program.cs",
+              "RelativeToolTip": "GetFileDetails\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-21T09:01:41.268Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\patterncode\patterncode\bin\Debug\patterncode.exe.config
+C:\Users\Pooja\source\repos\patterncode\patterncode\bin\Debug\patterncode.exe
+C:\Users\Pooja\source\repos\patterncode\patterncode\bin\Debug\patterncode.pdb
+C:\Users\Pooja\source\repos\patterncode\patterncode\obj\Debug\patterncode.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\patterncode\patterncode\obj\Debug\patterncode.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\patterncode\patterncode\obj\Debug\patterncode.exe
+C:\Users\Pooja\source\repos\patterncode\patterncode\obj\Debug\patterncode.pdb

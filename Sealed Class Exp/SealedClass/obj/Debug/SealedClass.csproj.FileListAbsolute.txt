@@ -1,0 +1,2 @@
+E:\DOT NET\Csharp\console\SealedClass\SealedClass\obj\Debug\SealedClass.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\SealedClass\SealedClass\obj\Debug\SealedClass.csproj.CoreCompileInputs.cache

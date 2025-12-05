@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "0bV1Hn9bM3LRgS+7vOsnGsbdLUAqfJvxn+nLT7eEFWc=",
+  "Source": "ITBOOSTUP.APIGateway",
+  "BasePath": "_content/ITBOOSTUP.APIGateway",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

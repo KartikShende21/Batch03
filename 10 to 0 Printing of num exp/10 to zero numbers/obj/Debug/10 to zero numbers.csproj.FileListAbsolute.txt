@@ -1,0 +1,7 @@
+D:\.NET\c#\Console\10 to zero numbers\10 to zero numbers\bin\Debug\10 to zero numbers.exe.config
+D:\.NET\c#\Console\10 to zero numbers\10 to zero numbers\bin\Debug\10 to zero numbers.exe
+D:\.NET\c#\Console\10 to zero numbers\10 to zero numbers\bin\Debug\10 to zero numbers.pdb
+D:\.NET\c#\Console\10 to zero numbers\10 to zero numbers\obj\Debug\10 to zero numbers.csproj.AssemblyReference.cache
+D:\.NET\c#\Console\10 to zero numbers\10 to zero numbers\obj\Debug\10 to zero numbers.csproj.CoreCompileInputs.cache
+D:\.NET\c#\Console\10 to zero numbers\10 to zero numbers\obj\Debug\10 to zero numbers.exe
+D:\.NET\c#\Console\10 to zero numbers\10 to zero numbers\obj\Debug\10 to zero numbers.pdb

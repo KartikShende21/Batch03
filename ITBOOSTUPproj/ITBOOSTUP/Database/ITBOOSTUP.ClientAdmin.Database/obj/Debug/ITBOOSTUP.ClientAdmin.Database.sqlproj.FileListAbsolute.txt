@@ -1,0 +1,6 @@
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Database\ITBOOSTUP.ClientAdmin.Database\bin\Debug\ITBOOSTUP.ClientAdmin.Database.dacpac
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Database\ITBOOSTUP.ClientAdmin.Database\bin\Debug\ITBOOSTUP.ClientAdmin.Database.dll
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Database\ITBOOSTUP.ClientAdmin.Database\bin\Debug\ITBOOSTUP.ClientAdmin.Database.pdb
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Database\ITBOOSTUP.ClientAdmin.Database\obj\Debug\ITBOOSTUP.ClientAdmin.Database.sqlproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Database\ITBOOSTUP.ClientAdmin.Database\obj\Debug\ITBOOSTUP.ClientAdmin.Database.dll
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Database\ITBOOSTUP.ClientAdmin.Database\obj\Debug\ITBOOSTUP.ClientAdmin.Database.pdb

@@ -1,0 +1,7 @@
+D:\.NET\c#\Console\Switchcase 2\Switchcase 2\obj\Debug\Switchcase 2.csproj.AssemblyReference.cache
+D:\.NET\c#\Console\Switchcase 2\Switchcase 2\obj\Debug\Switchcase 2.csproj.CoreCompileInputs.cache
+D:\.NET\c#\Console\Switchcase 2\Switchcase 2\bin\Debug\Switchcase 2.exe.config
+D:\.NET\c#\Console\Switchcase 2\Switchcase 2\bin\Debug\Switchcase 2.exe
+D:\.NET\c#\Console\Switchcase 2\Switchcase 2\bin\Debug\Switchcase 2.pdb
+D:\.NET\c#\Console\Switchcase 2\Switchcase 2\obj\Debug\Switchcase 2.exe
+D:\.NET\c#\Console\Switchcase 2\Switchcase 2\obj\Debug\Switchcase 2.pdb

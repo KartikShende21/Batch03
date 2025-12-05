@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\Table of 2 using loop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49E268-1983-4169-8222-ED9D8F3C0834}|Table of 2 using loop\\Table of 2 using loop.csproj|e:\\dot net\\csharp\\console\\table of 2 using loop\\table of 2 using loop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49E268-1983-4169-8222-ED9D8F3C0834}|Table of 2 using loop\\Table of 2 using loop.csproj|solutionrelative:table of 2 using loop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\Table of 2 using loop\\Table of 2 using loop\\Program.cs",
+              "RelativeDocumentMoniker": "Table of 2 using loop\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\Table of 2 using loop\\Table of 2 using loop\\Program.cs",
+              "RelativeToolTip": "Table of 2 using loop\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T12:55:07.904Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

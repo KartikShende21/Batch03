@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Arithmatic Addition\Arithmatic Addition\bin\Debug\Arithmatic Addition.exe.config
+E:\DOT NET\Csharp\console\Arithmatic Addition\Arithmatic Addition\bin\Debug\Arithmatic Addition.exe
+E:\DOT NET\Csharp\console\Arithmatic Addition\Arithmatic Addition\bin\Debug\Arithmatic Addition.pdb
+E:\DOT NET\Csharp\console\Arithmatic Addition\Arithmatic Addition\obj\Debug\Arithmatic Addition.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Arithmatic Addition\Arithmatic Addition\obj\Debug\Arithmatic Addition.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Arithmatic Addition\Arithmatic Addition\obj\Debug\Arithmatic Addition.exe
+E:\DOT NET\Csharp\console\Arithmatic Addition\Arithmatic Addition\obj\Debug\Arithmatic Addition.pdb

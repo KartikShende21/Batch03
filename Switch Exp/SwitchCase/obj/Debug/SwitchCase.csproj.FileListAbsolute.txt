@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\SwitchCase\SwitchCase\obj\Debug\SwitchCase.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\SwitchCase\SwitchCase\obj\Debug\SwitchCase.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\SwitchCase\SwitchCase\bin\Debug\SwitchCase.exe.config
+E:\DOT NET\Csharp\console\SwitchCase\SwitchCase\bin\Debug\SwitchCase.exe
+E:\DOT NET\Csharp\console\SwitchCase\SwitchCase\bin\Debug\SwitchCase.pdb
+E:\DOT NET\Csharp\console\SwitchCase\SwitchCase\obj\Debug\SwitchCase.exe
+E:\DOT NET\Csharp\console\SwitchCase\SwitchCase\obj\Debug\SwitchCase.pdb

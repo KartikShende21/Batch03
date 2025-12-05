@@ -1,0 +1,6 @@
+E:\DOT NET\Csharp\console\Loggar\Loggar\obj\Debug\Loggar.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Loggar\Loggar\obj\Debug\Loggar.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Loggar\Loggar\bin\Debug\Loggar.dll
+E:\DOT NET\Csharp\console\Loggar\Loggar\bin\Debug\Loggar.pdb
+E:\DOT NET\Csharp\console\Loggar\Loggar\obj\Debug\Loggar.dll
+E:\DOT NET\Csharp\console\Loggar\Loggar\obj\Debug\Loggar.pdb

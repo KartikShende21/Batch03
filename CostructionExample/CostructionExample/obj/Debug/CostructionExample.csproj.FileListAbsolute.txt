@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\CostructionExample\CostructionExample\obj\Debug\CostructionExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\CostructionExample\CostructionExample\obj\Debug\CostructionExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\CostructionExample\CostructionExample\bin\Debug\CostructionExample.exe.config
+C:\Users\Pooja\source\repos\CostructionExample\CostructionExample\bin\Debug\CostructionExample.exe
+C:\Users\Pooja\source\repos\CostructionExample\CostructionExample\bin\Debug\CostructionExample.pdb
+C:\Users\Pooja\source\repos\CostructionExample\CostructionExample\obj\Debug\CostructionExample.exe
+C:\Users\Pooja\source\repos\CostructionExample\CostructionExample\obj\Debug\CostructionExample.pdb

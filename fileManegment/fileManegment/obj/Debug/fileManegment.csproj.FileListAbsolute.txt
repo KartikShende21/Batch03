@@ -1,0 +1,6 @@
+C:\Users\Pooja\source\repos\fileManegment\fileManegment\bin\Debug\fileManegment.pdb
+C:\Users\Pooja\source\repos\fileManegment\fileManegment\obj\Debug\fileManegment.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\fileManegment\fileManegment\obj\Debug\fileManegment.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\fileManegment\fileManegment\obj\Debug\fileManegment.dll
+C:\Users\Pooja\source\repos\fileManegment\fileManegment\obj\Debug\fileManegment.pdb
+C:\Users\Pooja\source\repos\fileManegment\fileManegment\obj\Debug\fileMane.489BBF4E.Up2Date

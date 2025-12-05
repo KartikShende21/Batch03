@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\inputNmber\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A8E88F-D61D-416A-9A9E-FC0C6DAB9395}|inputNmber\\inputNmber.csproj|c:\\users\\pooja\\source\\repos\\inputnmber\\inputnmber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A8E88F-D61D-416A-9A9E-FC0C6DAB9395}|inputNmber\\inputNmber.csproj|solutionrelative:inputnmber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\inputNmber\\inputNmber\\Program.cs",
+              "RelativeDocumentMoniker": "inputNmber\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\inputNmber\\inputNmber\\Program.cs",
+              "RelativeToolTip": "inputNmber\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T17:18:01.066Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

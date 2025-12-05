@@ -1,0 +1,11 @@
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\bin\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.deps.json
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\bin\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.dll
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\bin\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.pdb
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\obj\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\obj\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.AssemblyInfoInputs.cache
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\obj\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.AssemblyInfo.cs
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\obj\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\obj\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.dll
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\obj\Debug\net9.0\refint\ITBOOSTUP.ClientAdmin.Domain.dll
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\obj\Debug\net9.0\ITBOOSTUP.ClientAdmin.Domain.pdb
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\ClientAdmin\ITBOOSTUP.ClientAdmin.Domain\obj\Debug\net9.0\ref\ITBOOSTUP.ClientAdmin.Domain.dll

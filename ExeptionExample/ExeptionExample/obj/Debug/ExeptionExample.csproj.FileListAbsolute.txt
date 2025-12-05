@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\ExeptionExample\ExeptionExample\bin\Debug\ExeptionExample.exe.config
+E:\DOT NET\Csharp\console\ExeptionExample\ExeptionExample\bin\Debug\ExeptionExample.exe
+E:\DOT NET\Csharp\console\ExeptionExample\ExeptionExample\bin\Debug\ExeptionExample.pdb
+E:\DOT NET\Csharp\console\ExeptionExample\ExeptionExample\obj\Debug\ExeptionExample.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\ExeptionExample\ExeptionExample\obj\Debug\ExeptionExample.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\ExeptionExample\ExeptionExample\obj\Debug\ExeptionExample.exe
+E:\DOT NET\Csharp\console\ExeptionExample\ExeptionExample\obj\Debug\ExeptionExample.pdb

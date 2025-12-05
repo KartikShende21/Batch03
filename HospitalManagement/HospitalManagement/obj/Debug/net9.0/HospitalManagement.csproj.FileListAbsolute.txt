@@ -1,0 +1,9 @@
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.AssemblyInfoInputs.cache
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.AssemblyInfo.cs
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.RazorAssemblyInfo.cache
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.RazorAssemblyInfo.cs
+C:\Users\Pooja\source\repos\HospitalManagement\HospitalManagement\obj\Debug\net9.0\HospitalManagement.MvcApplicationPartsAssemblyInfo.cs

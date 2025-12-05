@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{490334D9-4E97-4557-9624-A86173C7F7D1}|InheritanceExample\\InheritanceExample.csproj|C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\inheritanceexample\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490334D9-4E97-4557-9624-A86173C7F7D1}|InheritanceExample\\InheritanceExample.csproj|solutionrelative:inheritanceexample\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490334D9-4E97-4557-9624-A86173C7F7D1}|InheritanceExample\\InheritanceExample.csproj|c:\\users\\pooja\\source\\repos\\inheritanceexample\\inheritanceexample\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490334D9-4E97-4557-9624-A86173C7F7D1}|InheritanceExample\\InheritanceExample.csproj|solutionrelative:inheritanceexample\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490334D9-4E97-4557-9624-A86173C7F7D1}|InheritanceExample\\InheritanceExample.csproj|C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\inheritanceexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490334D9-4E97-4557-9624-A86173C7F7D1}|InheritanceExample\\InheritanceExample.csproj|solutionrelative:inheritanceexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\InheritanceExample\\Company.cs",
+              "RelativeDocumentMoniker": "InheritanceExample\\Company.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\InheritanceExample\\Company.cs",
+              "RelativeToolTip": "InheritanceExample\\Company.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T19:09:14.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoomService.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\InheritanceExample\\RoomService.cs",
+              "RelativeDocumentMoniker": "InheritanceExample\\RoomService.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\InheritanceExample\\RoomService.cs",
+              "RelativeToolTip": "InheritanceExample\\RoomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T19:08:20.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\InheritanceExample\\Program.cs",
+              "RelativeDocumentMoniker": "InheritanceExample\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\InheritanceExample\\InheritanceExample\\Program.cs",
+              "RelativeToolTip": "InheritanceExample\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T19:07:48.427Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

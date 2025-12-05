@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\Employees\Employees\obj\Debug\Employees.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\Employees\Employees\obj\Debug\Employees.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Employees\Employees\bin\Debug\Employees.exe.config
+C:\Users\Pooja\source\repos\Employees\Employees\bin\Debug\Employees.exe
+C:\Users\Pooja\source\repos\Employees\Employees\bin\Debug\Employees.pdb
+C:\Users\Pooja\source\repos\Employees\Employees\obj\Debug\Employees.exe
+C:\Users\Pooja\source\repos\Employees\Employees\obj\Debug\Employees.pdb

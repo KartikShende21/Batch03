@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ITBOOSTUP.ProductAdmin.Domain/1.0.0": {
+        "runtime": {
+          "ITBOOSTUP.ProductAdmin.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ITBOOSTUP.ProductAdmin.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

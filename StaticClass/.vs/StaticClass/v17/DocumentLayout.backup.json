@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\StaticClass\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{806100FB-B8B8-438F-B59E-E207B4D6CF51}|StaticClass\\StaticClass.csproj|e:\\dot net\\csharp\\console\\staticclass\\staticclass\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{806100FB-B8B8-438F-B59E-E207B4D6CF51}|StaticClass\\StaticClass.csproj|solutionrelative:staticclass\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806100FB-B8B8-438F-B59E-E207B4D6CF51}|StaticClass\\StaticClass.csproj|e:\\dot net\\csharp\\console\\staticclass\\staticclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{806100FB-B8B8-438F-B59E-E207B4D6CF51}|StaticClass\\StaticClass.csproj|solutionrelative:staticclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806100FB-B8B8-438F-B59E-E207B4D6CF51}|StaticClass\\StaticClass.csproj|e:\\dot net\\csharp\\console\\staticclass\\staticclass\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{806100FB-B8B8-438F-B59E-E207B4D6CF51}|StaticClass\\StaticClass.csproj|solutionrelative:staticclass\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Log.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\StaticClass\\StaticClass\\Log.cs",
+              "RelativeDocumentMoniker": "StaticClass\\Log.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\StaticClass\\StaticClass\\Log.cs",
+              "RelativeToolTip": "StaticClass\\Log.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T08:18:21.311Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\StaticClass\\StaticClass\\Employee.cs",
+              "RelativeDocumentMoniker": "StaticClass\\Employee.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\StaticClass\\StaticClass\\Employee.cs",
+              "RelativeToolTip": "StaticClass\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T08:05:02.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\StaticClass\\StaticClass\\Program.cs",
+              "RelativeDocumentMoniker": "StaticClass\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\StaticClass\\StaticClass\\Program.cs",
+              "RelativeToolTip": "StaticClass\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T08:03:41.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

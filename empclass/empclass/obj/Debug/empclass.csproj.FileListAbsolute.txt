@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\empclass\empclass\bin\Debug\empclass.exe.config
+C:\Users\Pooja\source\repos\empclass\empclass\bin\Debug\empclass.exe
+C:\Users\Pooja\source\repos\empclass\empclass\bin\Debug\empclass.pdb
+C:\Users\Pooja\source\repos\empclass\empclass\obj\Debug\empclass.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\empclass\empclass\obj\Debug\empclass.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\empclass\empclass\obj\Debug\empclass.exe
+C:\Users\Pooja\source\repos\empclass\empclass\obj\Debug\empclass.pdb

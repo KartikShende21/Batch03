@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\abstrctexample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84576CA4-CAAA-4749-86F6-8031F3F57FE1}|abstrctexample\\abstrctexample.csproj|C:\\Users\\Pooja\\source\\repos\\abstrctexample\\abstrctexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84576CA4-CAAA-4749-86F6-8031F3F57FE1}|abstrctexample\\abstrctexample.csproj|solutionrelative:abstrctexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84576CA4-CAAA-4749-86F6-8031F3F57FE1}|abstrctexample\\abstrctexample.csproj|c:\\users\\pooja\\source\\repos\\abstrctexample\\abstrctexample\\compnay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84576CA4-CAAA-4749-86F6-8031F3F57FE1}|abstrctexample\\abstrctexample.csproj|solutionrelative:abstrctexample\\compnay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84576CA4-CAAA-4749-86F6-8031F3F57FE1}|abstrctexample\\abstrctexample.csproj|C:\\Users\\Pooja\\source\\repos\\abstrctexample\\abstrctexample\\employeee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84576CA4-CAAA-4749-86F6-8031F3F57FE1}|abstrctexample\\abstrctexample.csproj|solutionrelative:abstrctexample\\employeee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "employeee.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\abstrctexample\\abstrctexample\\employeee.cs",
+              "RelativeDocumentMoniker": "abstrctexample\\employeee.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\abstrctexample\\abstrctexample\\employeee.cs",
+              "RelativeToolTip": "abstrctexample\\employeee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T08:44:40.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "compnay.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\abstrctexample\\abstrctexample\\compnay.cs",
+              "RelativeDocumentMoniker": "abstrctexample\\compnay.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\abstrctexample\\abstrctexample\\compnay.cs",
+              "RelativeToolTip": "abstrctexample\\compnay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T08:40:49.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\abstrctexample\\abstrctexample\\Program.cs",
+              "RelativeDocumentMoniker": "abstrctexample\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\abstrctexample\\abstrctexample\\Program.cs",
+              "RelativeToolTip": "abstrctexample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T08:40:00.362Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

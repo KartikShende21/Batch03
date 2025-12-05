@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\Exeption\Exeption\bin\Debug\Exeption.exe.config
+C:\Users\Pooja\source\repos\Exeption\Exeption\bin\Debug\Exeption.exe
+C:\Users\Pooja\source\repos\Exeption\Exeption\bin\Debug\Exeption.pdb
+C:\Users\Pooja\source\repos\Exeption\Exeption\obj\Debug\Exeption.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\Exeption\Exeption\obj\Debug\Exeption.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Exeption\Exeption\obj\Debug\Exeption.exe
+C:\Users\Pooja\source\repos\Exeption\Exeption\obj\Debug\Exeption.pdb

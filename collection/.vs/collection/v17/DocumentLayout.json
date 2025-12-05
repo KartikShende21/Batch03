@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\collection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1D216C-3083-4C93-9D96-A51F9BD362D1}|collection\\collection.csproj|c:\\users\\pooja\\source\\repos\\collection\\collection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1D216C-3083-4C93-9D96-A51F9BD362D1}|collection\\collection.csproj|solutionrelative:collection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\collection\\collection\\Program.cs",
+              "RelativeDocumentMoniker": "collection\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\collection\\collection\\Program.cs",
+              "RelativeToolTip": "collection\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T08:04:16.776Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

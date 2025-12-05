@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\bitwise\bitwise\bin\Debug\bitwise.exe.config
+D:\Dot Net\c#\console\Calculator\bitwise\bitwise\bin\Debug\bitwise.exe
+D:\Dot Net\c#\console\Calculator\bitwise\bitwise\bin\Debug\bitwise.pdb
+D:\Dot Net\c#\console\Calculator\bitwise\bitwise\obj\Debug\bitwise.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\bitwise\bitwise\obj\Debug\bitwise.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\bitwise\bitwise\obj\Debug\bitwise.exe
+D:\Dot Net\c#\console\Calculator\bitwise\bitwise\obj\Debug\bitwise.pdb

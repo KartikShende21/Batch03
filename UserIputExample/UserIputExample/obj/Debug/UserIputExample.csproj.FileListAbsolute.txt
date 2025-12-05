@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\UserIputExample\UserIputExample\bin\Debug\UserIputExample.exe.config
+C:\Users\Pooja\source\repos\UserIputExample\UserIputExample\bin\Debug\UserIputExample.exe
+C:\Users\Pooja\source\repos\UserIputExample\UserIputExample\bin\Debug\UserIputExample.pdb
+C:\Users\Pooja\source\repos\UserIputExample\UserIputExample\obj\Debug\UserIputExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\UserIputExample\UserIputExample\obj\Debug\UserIputExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\UserIputExample\UserIputExample\obj\Debug\UserIputExample.exe
+C:\Users\Pooja\source\repos\UserIputExample\UserIputExample\obj\Debug\UserIputExample.pdb

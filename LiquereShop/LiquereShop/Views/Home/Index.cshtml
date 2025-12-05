@@ -1,0 +1,113 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquor Shop Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #8b0000, #330000);
+            color: #fff;
+        }
+
+        header {
+            background: #330000;
+            padding: 20px;
+            text-align: center;
+            color: #ffcc00;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+
+        .action-buttons {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .action-buttons {
+            display: flex; /* Aligns buttons in a row */
+            gap: 15px; /* Space between buttons */
+            justify-content: center; /* Centers the buttons horizontally */
+            margin-top: 20px; /* Adds space above the buttons */
+        }
+
+            .action-buttons a {
+                display: inline-block;
+                padding: 10px 20px; /* Adds space inside the buttons */
+                font-size: 16px; /* Increases text size */
+                font-weight: 600; /* Makes the text bold */
+                text-align: center; /* Centers text within the button */
+                text-decoration: none; /* Removes underline */
+                color: #ffffff; /* Text color */
+                background-color: #007bff; /* Button background color */
+                border-radius: 5px; /* Rounds button corners */
+                transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth hover and active effects */
+            }
+
+                .action-buttons a:hover {
+                    background-color: #0056b3; /* Darker shade for hover */
+                    transform: scale(1.05); /* Slight zoom effect on hover */
+                }
+
+                .action-buttons a:active {
+                    background-color: #003d80; /* Even darker shade for active state */
+                    transform: scale(0.98); /* Shrinks slightly when clicked */
+                }
+
+
+            .action-buttons button {
+                background: #ffcc00;
+                color: #000;
+                font-size: 16px;
+                font-weight: bold;
+                padding: 10px 20px;
+                margin: 5px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                transition: background 0.3s;
+            }
+
+                .action-buttons button:hover {
+                    background: #ff9900;
+                }
+
+        footer {
+            background: #330000;
+            color: #ffcc00;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Welcome to the Liquor Shop
+    </header>
+
+    
+
+        <div class="action-buttons">
+            <a asp-area="" asp-controller="User" asp-action="SignIn" class="text-white">SignIn</a>
+            <a asp-area="" asp-controller="User" asp-action="LogIn" class="text-white">LogIn</a>
+       
+        </div>
+    <div> 
+        <img src="C:\Users\Pooja\Pictures\Saved Pictures\pic.jpg" /> 
+    </div>
+
+    <footer>
+        &copy; 2025 Liquor Shop. All rights reserved.
+    </footer>
+</body>
+</html>

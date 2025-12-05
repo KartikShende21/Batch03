@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\Array Reverse exp\Array Reverse exp\bin\Debug\Array Reverse exp.exe.config
+C:\Users\Pooja\source\repos\Array Reverse exp\Array Reverse exp\bin\Debug\Array Reverse exp.exe
+C:\Users\Pooja\source\repos\Array Reverse exp\Array Reverse exp\bin\Debug\Array Reverse exp.pdb
+C:\Users\Pooja\source\repos\Array Reverse exp\Array Reverse exp\obj\Debug\Array Reverse exp.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\Array Reverse exp\Array Reverse exp\obj\Debug\Array Reverse exp.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Array Reverse exp\Array Reverse exp\obj\Debug\Array Reverse exp.exe
+C:\Users\Pooja\source\repos\Array Reverse exp\Array Reverse exp\obj\Debug\Array Reverse exp.pdb

@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\Company\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97324272-2A56-4A34-973A-EE1A43263DFE}|Company\\Company.csproj|c:\\users\\pooja\\source\\repos\\company\\company\\companydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97324272-2A56-4A34-973A-EE1A43263DFE}|Company\\Company.csproj|solutionrelative:company\\companydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97324272-2A56-4A34-973A-EE1A43263DFE}|Company\\Company.csproj|C:\\Users\\Pooja\\source\\repos\\Company\\company\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97324272-2A56-4A34-973A-EE1A43263DFE}|Company\\Company.csproj|solutionrelative:company\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompanyDetails.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Company\\Company\\CompanyDetails.cs",
+              "RelativeDocumentMoniker": "Company\\CompanyDetails.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Company\\Company\\CompanyDetails.cs",
+              "RelativeToolTip": "Company\\CompanyDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-30T08:51:04.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Company\\Company\\Program.cs",
+              "RelativeDocumentMoniker": "Company\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Company\\Company\\Program.cs",
+              "RelativeToolTip": "Company\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-30T08:47:36.977Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

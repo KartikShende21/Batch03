@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\StreamExample\StreamExample\bin\Debug\StreamExample.exe.config
+E:\DOT NET\Csharp\console\StreamExample\StreamExample\bin\Debug\StreamExample.exe
+E:\DOT NET\Csharp\console\StreamExample\StreamExample\bin\Debug\StreamExample.pdb
+E:\DOT NET\Csharp\console\StreamExample\StreamExample\obj\Debug\StreamExample.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\StreamExample\StreamExample\obj\Debug\StreamExample.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\StreamExample\StreamExample\obj\Debug\StreamExample.exe
+E:\DOT NET\Csharp\console\StreamExample\StreamExample\obj\Debug\StreamExample.pdb

@@ -1,0 +1,499 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+         <!DOCTYPE html >
+        <html lang="en" >
+        <head >
+        <meta charset="UTF-8" >
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+        <title > Whiskey Table</title >
+        <style >
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        .whiskey-table-container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #6b4e2d;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        thead {
+            background-color: #6b4e2d;
+            color: #fff;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            font-size: 16px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tbody tr:hover {
+            background-color: #e9ecef;
+        }
+
+        
+
+        .measurements {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+            .measurements li {
+                margin-bottom: 5px;
+            }
+
+        .price {
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        .add-to-cart {
+            background-color: #007bff;
+            color: #fff;
+            border: outset;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+            .add-to-cart:hover {
+                background-color: #8b0000;
+            }
+
+        .cart-container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+            .cart-container h2 {
+                text-align: center;
+                color: #007bff;
+            }
+
+        .cart-item {
+            margin-bottom: 10px;
+        }
+
+       
+
+    </style>
+</head>
+<body>
+    <div class="whiskey-table-container">
+        <h1>Whiskey Brands</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Sr. No.</th>
+                    <th>Brand Name</th>
+                    <th>Price</th>
+                    <th>Available Measurements</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Glenfiddich 12 Years Old</td>
+                    <td class="price">$49.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Glenfiddich 12 Years Old" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Glenfiddich 12 Years Old" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Glenfiddich 12 Years Old" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Jameson Irish Whiskey</td>
+                    <td class="price">$34.99</td>
+                    <td>
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Jameson Irish Whiskey" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Jameson Irish Whiskey" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Jameson Irish Whiskey" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Macallan Double cask 12 Years</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Macallan Double Cask 12 Years" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Macallan Double Cask 12 Years" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Jameson Macallan Double Cask 12 Years" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+
+                <tr>
+                    <td>4</td>
+                    <td>Chivas</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Chivas" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Chivas" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Chivas" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+
+                <tr>
+                    <td>5</td>
+                    <td>Grant's</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Grant's" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Grant's" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Grant's" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Isabella's Islay</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Isabella's Islay" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Isabella's Islay" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Isabella's Islay" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                    
+                </tr>
+                
+
+
+                <tr>
+                    <td>7</td>
+                    <td>Dalmore</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Dalmore" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Dalmore" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Dalmore" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td>Dalmore 64 Trinitas</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Dalmore 64 Trinitas" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Dalmore 64 Trinitas" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Dalmore 64 Trinitas" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                    
+                </tr>
+
+
+                <tr>
+                    <td>9</td>
+                    <td>Royal Stag</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Royal Stag" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Royal Stag" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Royal Stag" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>10</td>
+                    <td>Officer's Choice Blue Label</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Officer's Choice Blue Label" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Officer's Choice Blue Label" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Officer's Choice Blue Label" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>11</td>
+                    <td>Imperial Blue</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Imperial Blue" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Imperial Blue" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Imperial Blue" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>12</td>
+                    <td>Royal Challenge </td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Royal Challenge" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Royal Challenge" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Royal Challenge" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>13</td>
+                    <td>Sterling Reserve</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Sterling Reserve" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Sterling Reserve" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Sterling Reserve" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>14</td>
+                    <td>Signature</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Signature" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Signature" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Signature" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>15</td>
+                    <td>Director's Spacial</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Director's Spacial" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Director's Spacial" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Director's Spacial" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>16</td>
+                    <td>Blender Pride</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Blender Pride" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Blender Pride" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Blender Pride" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                  
+                </tr>
+
+               
+                <tr>
+                    <td>17</td>
+                    <td>McDowell's No.1</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="McDowell's No.1" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="McDowell's No.1" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="McDowell's No.1" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>18</td>
+                    <td>Sula Vineyards Eclipse</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Sula Vineyards Eclipse" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Sula Vineyards Eclipse" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Sula Vineyards Eclipse" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                    
+                </tr>
+
+                <tr>
+                    <td>19</td>
+                    <td>Royal Tiger </td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Royal Tiger" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Royal Tiger" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Royal Tiger" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                    
+                </tr>
+
+                <tr>
+                    <td>20</td>
+                    <td>Kamet Indian Single Malt </td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Kamet Indian Single Malt" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Kamet Indian Single Malt" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Kamet Indian Single Malt" data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                  
+                </tr>
+
+                <tr>
+                    <td>21</td>
+                    <td>Rampur Indian Single Malt </td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Rampur  Indian Single malt " data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Rampur  Indian Single malt " data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Rampur  Indian Single malt " data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>22</td>
+                    <td>Paul John Single Malt</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Paul John Single malt " data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Paul John Single malt " data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand=" Paul John Single malt " data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                    
+                </tr>
+
+                <tr>
+                    <td>23</td>
+                    <td>Indri-Trini Single Malt</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Indri-Trini Single malt " data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Indri-Trini Single malt " data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Indri-Trini Single malt " data-price="$49.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                   
+                </tr>
+
+                <tr>
+                    <td>24</td>
+                    <td>Amrut Fusion Single Malt</td>
+                    <td class="price">$69.99</td>
+                    <td>
+
+                        <ul class="measurements">
+                            <li>50ml <button class="add-to-cart" data-brand="Amrut Fusion Single Malt" data-price="$49.99" data-size="50ml">Add to Cart</button></li>
+                            <li>750ml <button class="add-to-cart" data-brand="Amrut Fusion Single Malt" data-price="$49.99" data-size="750ml">Add to Cart</button></li>
+                            <li>1L <button class="add-to-cart" data-brand="Amrut Fusion Single Malt" data-price="$60.99" data-size="1L">Add to Cart</button></li>
+                        </ul>
+                    </td>
+                    
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

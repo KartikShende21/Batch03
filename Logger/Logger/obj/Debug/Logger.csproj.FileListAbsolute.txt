@@ -1,0 +1,6 @@
+C:\Users\Pooja\source\repos\Logger\Logger\bin\Debug\Logger.dll
+C:\Users\Pooja\source\repos\Logger\Logger\bin\Debug\Logger.pdb
+C:\Users\Pooja\source\repos\Logger\Logger\obj\Debug\Logger.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\Logger\Logger\obj\Debug\Logger.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Logger\Logger\obj\Debug\Logger.dll
+C:\Users\Pooja\source\repos\Logger\Logger\obj\Debug\Logger.pdb

@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\multiplication\multiplication\bin\Debug\multiplication.exe.config
+C:\Users\Pooja\source\repos\multiplication\multiplication\bin\Debug\multiplication.exe
+C:\Users\Pooja\source\repos\multiplication\multiplication\bin\Debug\multiplication.pdb
+C:\Users\Pooja\source\repos\multiplication\multiplication\obj\Debug\multiplication.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\multiplication\multiplication\obj\Debug\multiplication.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\multiplication\multiplication\obj\Debug\multiplication.exe
+C:\Users\Pooja\source\repos\multiplication\multiplication\obj\Debug\multiplication.pdb

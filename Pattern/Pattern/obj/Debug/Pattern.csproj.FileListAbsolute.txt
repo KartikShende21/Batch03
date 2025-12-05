@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Pattern\Pattern\bin\Debug\Pattern.exe.config
+E:\DOT NET\Csharp\console\Pattern\Pattern\bin\Debug\Pattern.exe
+E:\DOT NET\Csharp\console\Pattern\Pattern\bin\Debug\Pattern.pdb
+E:\DOT NET\Csharp\console\Pattern\Pattern\obj\Debug\Pattern.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Pattern\Pattern\obj\Debug\Pattern.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Pattern\Pattern\obj\Debug\Pattern.exe
+E:\DOT NET\Csharp\console\Pattern\Pattern\obj\Debug\Pattern.pdb

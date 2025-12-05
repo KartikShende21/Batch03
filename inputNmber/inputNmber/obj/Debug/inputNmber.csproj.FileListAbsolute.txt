@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\inputNmber\inputNmber\bin\Debug\inputNmber.exe.config
+C:\Users\Pooja\source\repos\inputNmber\inputNmber\bin\Debug\inputNmber.exe
+C:\Users\Pooja\source\repos\inputNmber\inputNmber\bin\Debug\inputNmber.pdb
+C:\Users\Pooja\source\repos\inputNmber\inputNmber\obj\Debug\inputNmber.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\inputNmber\inputNmber\obj\Debug\inputNmber.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\inputNmber\inputNmber\obj\Debug\inputNmber.exe
+C:\Users\Pooja\source\repos\inputNmber\inputNmber\obj\Debug\inputNmber.pdb

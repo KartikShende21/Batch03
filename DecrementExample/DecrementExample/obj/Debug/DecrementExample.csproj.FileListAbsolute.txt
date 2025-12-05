@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\DecrementExample\DecrementExample\bin\Debug\DecrementExample.exe.config
+C:\Users\Pooja\source\repos\DecrementExample\DecrementExample\bin\Debug\DecrementExample.exe
+C:\Users\Pooja\source\repos\DecrementExample\DecrementExample\bin\Debug\DecrementExample.pdb
+C:\Users\Pooja\source\repos\DecrementExample\DecrementExample\obj\Debug\DecrementExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\DecrementExample\DecrementExample\obj\Debug\DecrementExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\DecrementExample\DecrementExample\obj\Debug\DecrementExample.exe
+C:\Users\Pooja\source\repos\DecrementExample\DecrementExample\obj\Debug\DecrementExample.pdb

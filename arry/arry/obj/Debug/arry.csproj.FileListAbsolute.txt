@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\arry\arry\bin\Debug\arry.exe.config
+C:\Users\Pooja\source\repos\arry\arry\bin\Debug\arry.exe
+C:\Users\Pooja\source\repos\arry\arry\bin\Debug\arry.pdb
+C:\Users\Pooja\source\repos\arry\arry\obj\Debug\arry.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\arry\arry\obj\Debug\arry.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\arry\arry\obj\Debug\arry.exe
+C:\Users\Pooja\source\repos\arry\arry\obj\Debug\arry.pdb

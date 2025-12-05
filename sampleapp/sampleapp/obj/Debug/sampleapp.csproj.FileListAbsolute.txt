@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\sampleapp\sampleapp\bin\Debug\sampleapp.exe.config
+C:\Users\Pooja\source\repos\sampleapp\sampleapp\bin\Debug\sampleapp.exe
+C:\Users\Pooja\source\repos\sampleapp\sampleapp\bin\Debug\sampleapp.pdb
+C:\Users\Pooja\source\repos\sampleapp\sampleapp\obj\Debug\sampleapp.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\sampleapp\sampleapp\obj\Debug\sampleapp.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\sampleapp\sampleapp\obj\Debug\sampleapp.exe
+C:\Users\Pooja\source\repos\sampleapp\sampleapp\obj\Debug\sampleapp.pdb

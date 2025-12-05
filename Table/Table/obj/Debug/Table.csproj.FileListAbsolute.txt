@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Table\Table\bin\Debug\Table.exe.config
+E:\DOT NET\Csharp\console\Table\Table\bin\Debug\Table.exe
+E:\DOT NET\Csharp\console\Table\Table\bin\Debug\Table.pdb
+E:\DOT NET\Csharp\console\Table\Table\obj\Debug\Table.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Table\Table\obj\Debug\Table.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Table\Table\obj\Debug\Table.exe
+E:\DOT NET\Csharp\console\Table\Table\obj\Debug\Table.pdb

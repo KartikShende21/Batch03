@@ -1,0 +1,6 @@
+@ITBoostup.ApiGateWay_HostAddress = http://localhost:5172
+
+GET {{ITBoostup.ApiGateWay_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

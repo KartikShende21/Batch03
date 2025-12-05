@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pornima\\Documents\\Desktop\\c#class\\multiclass delegate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF83D63-E61B-498F-9A62-AE026831A8C6}|multiclass delegate\\multiclass delegate.csproj|c:\\users\\pornima\\documents\\desktop\\c#class\\multiclass delegate\\multiclass delegate\\calculater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF83D63-E61B-498F-9A62-AE026831A8C6}|multiclass delegate\\multiclass delegate.csproj|solutionrelative:multiclass delegate\\calculater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF83D63-E61B-498F-9A62-AE026831A8C6}|multiclass delegate\\multiclass delegate.csproj|c:\\users\\pornima\\documents\\desktop\\c#class\\multiclass delegate\\multiclass delegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF83D63-E61B-498F-9A62-AE026831A8C6}|multiclass delegate\\multiclass delegate.csproj|solutionrelative:multiclass delegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "calculater.cs",
+              "DocumentMoniker": "C:\\Users\\Pornima\\Documents\\Desktop\\c#class\\multiclass delegate\\multiclass delegate\\calculater.cs",
+              "RelativeDocumentMoniker": "multiclass delegate\\calculater.cs",
+              "ToolTip": "C:\\Users\\Pornima\\Documents\\Desktop\\c#class\\multiclass delegate\\multiclass delegate\\calculater.cs",
+              "RelativeToolTip": "multiclass delegate\\calculater.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T08:56:07.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pornima\\Documents\\Desktop\\c#class\\multiclass delegate\\multiclass delegate\\Program.cs",
+              "RelativeDocumentMoniker": "multiclass delegate\\Program.cs",
+              "ToolTip": "C:\\Users\\Pornima\\Documents\\Desktop\\c#class\\multiclass delegate\\multiclass delegate\\Program.cs",
+              "RelativeToolTip": "multiclass delegate\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T08:55:52.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

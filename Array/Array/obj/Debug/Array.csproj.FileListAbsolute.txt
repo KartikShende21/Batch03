@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Array\Array\obj\Debug\Array.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Array\Array\obj\Debug\Array.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Array\Array\bin\Debug\Array.exe.config
+E:\DOT NET\Csharp\console\Array\Array\bin\Debug\Array.exe
+E:\DOT NET\Csharp\console\Array\Array\bin\Debug\Array.pdb
+E:\DOT NET\Csharp\console\Array\Array\obj\Debug\Array.exe
+E:\DOT NET\Csharp\console\Array\Array\obj\Debug\Array.pdb

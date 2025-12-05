@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D769760-6AB4-40A2-8FC8-AB7951EE31E0}|Demo1.API\\Demo1.API.csproj|c:\\users\\pooja\\source\\repos\\demo\\demo1.api\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D769760-6AB4-40A2-8FC8-AB7951EE31E0}|Demo1.API\\Demo1.API.csproj|solutionrelative:demo1.api\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D769760-6AB4-40A2-8FC8-AB7951EE31E0}|Demo1.API\\Demo1.API.csproj|c:\\users\\pooja\\source\\repos\\demo\\demo1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D769760-6AB4-40A2-8FC8-AB7951EE31E0}|Demo1.API\\Demo1.API.csproj|solutionrelative:demo1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCF3F2A-B517-4A27-B40B-830680ADF41B}|Demo.DataAccessLayer\\Demo.DataAccessLayer.csproj|c:\\users\\pooja\\source\\repos\\demo\\demo.dataaccesslayer\\repository\\companyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCF3F2A-B517-4A27-B40B-830680ADF41B}|Demo.DataAccessLayer\\Demo.DataAccessLayer.csproj|solutionrelative:demo.dataaccesslayer\\repository\\companyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7686A337-6D68-4B61-806A-DFE54435DADA}|Demo.PresentationLayer\\Demo.PresentationLayer.csproj|c:\\users\\pooja\\source\\repos\\demo\\demo.presentationlayer\\views\\company\\company.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7686A337-6D68-4B61-806A-DFE54435DADA}|Demo.PresentationLayer\\Demo.PresentationLayer.csproj|solutionrelative:demo.presentationlayer\\views\\company\\company.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7686A337-6D68-4B61-806A-DFE54435DADA}|Demo.PresentationLayer\\Demo.PresentationLayer.csproj|c:\\users\\pooja\\source\\repos\\demo\\demo.presentationlayer\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7686A337-6D68-4B61-806A-DFE54435DADA}|Demo.PresentationLayer\\Demo.PresentationLayer.csproj|solutionrelative:demo.presentationlayer\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9003090-A100-443F-9743-44091016345C}|Demo.BussineesLayer\\Demo.BussineesLayer.csproj|c:\\users\\pooja\\source\\repos\\demo\\demo.bussineeslayer\\irepository\\icompanyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9003090-A100-443F-9743-44091016345C}|Demo.BussineesLayer\\Demo.BussineesLayer.csproj|solutionrelative:demo.bussineeslayer\\irepository\\icompanyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7686A337-6D68-4B61-806A-DFE54435DADA}|Demo.PresentationLayer\\Demo.PresentationLayer.csproj|c:\\users\\pooja\\source\\repos\\demo\\demo.presentationlayer\\views\\company\\companyview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7686A337-6D68-4B61-806A-DFE54435DADA}|Demo.PresentationLayer\\Demo.PresentationLayer.csproj|solutionrelative:demo.presentationlayer\\views\\company\\companyview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7686A337-6D68-4B61-806A-DFE54435DADA}|Demo.PresentationLayer\\Demo.PresentationLayer.csproj|c:\\users\\pooja\\source\\repos\\demo\\demo.presentationlayer\\views\\company\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7686A337-6D68-4B61-806A-DFE54435DADA}|Demo.PresentationLayer\\Demo.PresentationLayer.csproj|solutionrelative:demo.presentationlayer\\views\\company\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo1.API\\Program.cs",
+              "RelativeDocumentMoniker": "Demo1.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo1.API\\Program.cs",
+              "RelativeToolTip": "Demo1.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:13:13.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo1.API\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "Demo1.API\\Controllers\\CompanyController.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo1.API\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "Demo1.API\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAAcAAACAMzMzMzMLwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:12:57.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Company.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.PresentationLayer\\Views\\Company\\Company.cshtml",
+              "RelativeDocumentMoniker": "Demo.PresentationLayer\\Views\\Company\\Company.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.PresentationLayer\\Views\\Company\\Company.cshtml",
+              "RelativeToolTip": "Demo.PresentationLayer\\Views\\Company\\Company.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T10:07:19.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CompanyView.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.PresentationLayer\\Views\\Company\\CompanyView.cshtml",
+              "RelativeDocumentMoniker": "Demo.PresentationLayer\\Views\\Company\\CompanyView.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.PresentationLayer\\Views\\Company\\CompanyView.cshtml",
+              "RelativeToolTip": "Demo.PresentationLayer\\Views\\Company\\CompanyView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T10:21:41.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICompanyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.BussineesLayer\\IRepository\\ICompanyRepository.cs",
+              "RelativeDocumentMoniker": "Demo.BussineesLayer\\IRepository\\ICompanyRepository.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.BussineesLayer\\IRepository\\ICompanyRepository.cs",
+              "RelativeToolTip": "Demo.BussineesLayer\\IRepository\\ICompanyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:06:01.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompanyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.DataAccessLayer\\Repository\\CompanyRepository.cs",
+              "RelativeDocumentMoniker": "Demo.DataAccessLayer\\Repository\\CompanyRepository.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.DataAccessLayer\\Repository\\CompanyRepository.cs",
+              "RelativeToolTip": "Demo.DataAccessLayer\\Repository\\CompanyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T09:49:28.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.PresentationLayer\\Views\\Company\\Create.cshtml",
+              "RelativeDocumentMoniker": "Demo.PresentationLayer\\Views\\Company\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.PresentationLayer\\Views\\Company\\Create.cshtml",
+              "RelativeToolTip": "Demo.PresentationLayer\\Views\\Company\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T09:46:52.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.PresentationLayer\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "Demo.PresentationLayer\\Controllers\\CompanyController.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\Demo\\Demo.PresentationLayer\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "Demo.PresentationLayer\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:48:04.301Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

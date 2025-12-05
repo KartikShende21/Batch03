@@ -1,0 +1,47 @@
+﻿@model LiquereShop.Models.ViewModel.LogInModel  
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquor Shop Login</title>
+    
+</head>
+<body>
+    <header>
+        Liquor Shop - Login
+    </header>
+
+    <div class="container">
+        <div class="login-box">
+            <h2>Login to Your Account</h2>
+            <form  method="post">
+                <div>
+                    <label for="email">Email</label>
+                    <input type="text" id="Email" name="Email" placeholder="Enter your email">
+                    <span asp-validation-for="Email" class="text-danger"></span>
+
+                </div>
+
+                <label for="password">Password</label>
+                <input type="password" id="Password" name="Password" placeholder="Enter your password">
+
+                <button type="submit" class="btn"> Login</button>
+                @* <a asp-area="" asp-controller="ProductCart" asp-action="Products"></a> *@
+                @* <a asp-area="" asp-controller="Home" asp-action="Index" class="text-white">LogIn</a> *@
+            </form>
+            <div class="footer">
+                <p>
+                    Don't have an account? 
+                    <a asp-area="" asp-controller="User" asp-action="SignIn" class="text-white">SignIn here</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

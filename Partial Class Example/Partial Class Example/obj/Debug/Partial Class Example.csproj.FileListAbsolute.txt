@@ -1,0 +1,8 @@
+C:\Users\Pooja\source\repos\Partial Class Example\Partial Class Example\bin\Debug\Partial Class Example.exe.config
+C:\Users\Pooja\source\repos\Partial Class Example\Partial Class Example\bin\Debug\Partial Class Example.exe
+C:\Users\Pooja\source\repos\Partial Class Example\Partial Class Example\bin\Debug\Partial Class Example.pdb
+C:\Users\Pooja\source\repos\Partial Class Example\Partial Class Example\obj\Debug\Partial Class Example.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\Partial Class Example\Partial Class Example\obj\Debug\Partial Class Example.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Partial Class Example\Partial Class Example\obj\Debug\Partial Class Example.exe
+C:\Users\Pooja\source\repos\Partial Class Example\Partial Class Example\obj\Debug\Partial Class Example.pdb
+C:\Users\Pooja\source\repos\Partial Class Example\Partial Class Example\obj\Debug\Partial Class Example.exe.config

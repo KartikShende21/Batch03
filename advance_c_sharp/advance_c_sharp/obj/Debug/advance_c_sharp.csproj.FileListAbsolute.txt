@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\advance_c_sharp\advance_c_sharp\bin\Debug\advance_c_sharp.exe.config
+C:\Users\Pooja\source\repos\advance_c_sharp\advance_c_sharp\bin\Debug\advance_c_sharp.exe
+C:\Users\Pooja\source\repos\advance_c_sharp\advance_c_sharp\bin\Debug\advance_c_sharp.pdb
+C:\Users\Pooja\source\repos\advance_c_sharp\advance_c_sharp\obj\Debug\advance_c_sharp.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\advance_c_sharp\advance_c_sharp\obj\Debug\advance_c_sharp.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\advance_c_sharp\advance_c_sharp\obj\Debug\advance_c_sharp.exe
+C:\Users\Pooja\source\repos\advance_c_sharp\advance_c_sharp\obj\Debug\advance_c_sharp.pdb

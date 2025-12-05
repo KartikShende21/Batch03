@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\WhileLoop\WhileLoop\bin\Debug\WhileLoop.exe.config
+E:\DOT NET\Csharp\console\WhileLoop\WhileLoop\bin\Debug\WhileLoop.exe
+E:\DOT NET\Csharp\console\WhileLoop\WhileLoop\bin\Debug\WhileLoop.pdb
+E:\DOT NET\Csharp\console\WhileLoop\WhileLoop\obj\Debug\WhileLoop.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\WhileLoop\WhileLoop\obj\Debug\WhileLoop.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\WhileLoop\WhileLoop\obj\Debug\WhileLoop.exe
+E:\DOT NET\Csharp\console\WhileLoop\WhileLoop\obj\Debug\WhileLoop.pdb

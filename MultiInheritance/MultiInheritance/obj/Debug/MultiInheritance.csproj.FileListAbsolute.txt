@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\MultiInheritance\MultiInheritance\bin\Debug\MultiInheritance.exe.config
+E:\DOT NET\Csharp\console\MultiInheritance\MultiInheritance\bin\Debug\MultiInheritance.exe
+E:\DOT NET\Csharp\console\MultiInheritance\MultiInheritance\bin\Debug\MultiInheritance.pdb
+E:\DOT NET\Csharp\console\MultiInheritance\MultiInheritance\obj\Debug\MultiInheritance.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\MultiInheritance\MultiInheritance\obj\Debug\MultiInheritance.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\MultiInheritance\MultiInheritance\obj\Debug\MultiInheritance.exe
+E:\DOT NET\Csharp\console\MultiInheritance\MultiInheritance\obj\Debug\MultiInheritance.pdb

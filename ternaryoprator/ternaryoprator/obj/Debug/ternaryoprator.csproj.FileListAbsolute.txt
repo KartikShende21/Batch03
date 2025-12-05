@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\ternaryoprator\ternaryoprator\bin\Debug\ternaryoprator.exe.config
+C:\Users\Pooja\source\repos\ternaryoprator\ternaryoprator\bin\Debug\ternaryoprator.exe
+C:\Users\Pooja\source\repos\ternaryoprator\ternaryoprator\bin\Debug\ternaryoprator.pdb
+C:\Users\Pooja\source\repos\ternaryoprator\ternaryoprator\obj\Debug\ternaryoprator.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\ternaryoprator\ternaryoprator\obj\Debug\ternaryoprator.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\ternaryoprator\ternaryoprator\obj\Debug\ternaryoprator.exe
+C:\Users\Pooja\source\repos\ternaryoprator\ternaryoprator\obj\Debug\ternaryoprator.pdb

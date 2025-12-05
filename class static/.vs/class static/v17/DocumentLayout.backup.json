@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D13F2DA7-A457-4DBE-8DCB-567EA3FB4DE4}|class static\\class static.csproj|d:\\dot net\\c#\\console\\calculator\\class static\\class static\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D13F2DA7-A457-4DBE-8DCB-567EA3FB4DE4}|class static\\class static.csproj|solutionrelative:class static\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D13F2DA7-A457-4DBE-8DCB-567EA3FB4DE4}|class static\\class static.csproj|d:\\dot net\\c#\\console\\calculator\\class static\\class static\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D13F2DA7-A457-4DBE-8DCB-567EA3FB4DE4}|class static\\class static.csproj|solutionrelative:class static\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D13F2DA7-A457-4DBE-8DCB-567EA3FB4DE4}|class static\\class static.csproj|D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D13F2DA7-A457-4DBE-8DCB-567EA3FB4DE4}|class static\\class static.csproj|solutionrelative:class static\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D13F2DA7-A457-4DBE-8DCB-567EA3FB4DE4}|class static\\class static.csproj|D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D13F2DA7-A457-4DBE-8DCB-567EA3FB4DE4}|class static\\class static.csproj|solutionrelative:class static\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "log.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\log.cs",
+              "RelativeDocumentMoniker": "class static\\log.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\log.cs",
+              "RelativeToolTip": "class static\\log.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T08:18:03.489Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\Program.cs",
+              "RelativeDocumentMoniker": "class static\\Program.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\Program.cs",
+              "RelativeToolTip": "class static\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T07:39:44.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "manager.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\manager.cs",
+              "RelativeDocumentMoniker": "class static\\manager.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\manager.cs",
+              "RelativeToolTip": "class static\\manager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T08:26:09.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\Employee.cs",
+              "RelativeDocumentMoniker": "class static\\Employee.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\class static\\class static\\Employee.cs",
+              "RelativeToolTip": "class static\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T08:03:09.782Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

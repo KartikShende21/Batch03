@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\hashtable\hashtable\obj\Debug\hashtable.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\hashtable\hashtable\obj\Debug\hashtable.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\hashtable\hashtable\bin\Debug\hashtable.exe.config
+D:\Dot Net\c#\console\Calculator\hashtable\hashtable\bin\Debug\hashtable.exe
+D:\Dot Net\c#\console\Calculator\hashtable\hashtable\bin\Debug\hashtable.pdb
+D:\Dot Net\c#\console\Calculator\hashtable\hashtable\obj\Debug\hashtable.exe
+D:\Dot Net\c#\console\Calculator\hashtable\hashtable\obj\Debug\hashtable.pdb

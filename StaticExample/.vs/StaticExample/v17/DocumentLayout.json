@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\StaticExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08D7C30E-AA70-4CB9-B1FC-94C64C73B0BE}|StaticExample\\StaticExample.csproj|e:\\dot net\\csharp\\console\\staticexample\\staticexample\\staticclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08D7C30E-AA70-4CB9-B1FC-94C64C73B0BE}|StaticExample\\StaticExample.csproj|solutionrelative:staticexample\\staticclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08D7C30E-AA70-4CB9-B1FC-94C64C73B0BE}|StaticExample\\StaticExample.csproj|e:\\dot net\\csharp\\console\\staticexample\\staticexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08D7C30E-AA70-4CB9-B1FC-94C64C73B0BE}|StaticExample\\StaticExample.csproj|solutionrelative:staticexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StaticClass.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\StaticExample\\StaticExample\\StaticClass.cs",
+              "RelativeDocumentMoniker": "StaticExample\\StaticClass.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\StaticExample\\StaticExample\\StaticClass.cs*",
+              "RelativeToolTip": "StaticExample\\StaticClass.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T09:37:12.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\StaticExample\\StaticExample\\Program.cs",
+              "RelativeDocumentMoniker": "StaticExample\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\StaticExample\\StaticExample\\Program.cs*",
+              "RelativeToolTip": "StaticExample\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T09:35:54.106Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\logical\logical\bin\Debug\logical.exe.config
+D:\Dot Net\c#\console\Calculator\logical\logical\bin\Debug\logical.exe
+D:\Dot Net\c#\console\Calculator\logical\logical\bin\Debug\logical.pdb
+D:\Dot Net\c#\console\Calculator\logical\logical\obj\Debug\logical.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\logical\logical\obj\Debug\logical.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\logical\logical\obj\Debug\logical.exe
+D:\Dot Net\c#\console\Calculator\logical\logical\obj\Debug\logical.pdb

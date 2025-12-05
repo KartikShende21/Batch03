@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\collection\collection\bin\Debug\collection.exe.config
+C:\Users\Pooja\source\repos\collection\collection\bin\Debug\collection.exe
+C:\Users\Pooja\source\repos\collection\collection\bin\Debug\collection.pdb
+C:\Users\Pooja\source\repos\collection\collection\obj\Debug\collection.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\collection\collection\obj\Debug\collection.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\collection\collection\obj\Debug\collection.exe
+C:\Users\Pooja\source\repos\collection\collection\obj\Debug\collection.pdb

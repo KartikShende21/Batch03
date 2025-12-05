@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\ModulusExample\ModulusExample\bin\Debug\ModulusExample.exe.config
+C:\Users\Pooja\source\repos\ModulusExample\ModulusExample\bin\Debug\ModulusExample.exe
+C:\Users\Pooja\source\repos\ModulusExample\ModulusExample\bin\Debug\ModulusExample.pdb
+C:\Users\Pooja\source\repos\ModulusExample\ModulusExample\obj\Debug\ModulusExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\ModulusExample\ModulusExample\obj\Debug\ModulusExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\ModulusExample\ModulusExample\obj\Debug\ModulusExample.exe
+C:\Users\Pooja\source\repos\ModulusExample\ModulusExample\obj\Debug\ModulusExample.pdb

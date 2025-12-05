@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Table of 2 using loop\Table of 2 using loop\bin\Debug\Table of 2 using loop.exe.config
+E:\DOT NET\Csharp\console\Table of 2 using loop\Table of 2 using loop\bin\Debug\Table of 2 using loop.exe
+E:\DOT NET\Csharp\console\Table of 2 using loop\Table of 2 using loop\bin\Debug\Table of 2 using loop.pdb
+E:\DOT NET\Csharp\console\Table of 2 using loop\Table of 2 using loop\obj\Debug\Table of 2 using loop.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Table of 2 using loop\Table of 2 using loop\obj\Debug\Table of 2 using loop.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Table of 2 using loop\Table of 2 using loop\obj\Debug\Table of 2 using loop.exe
+E:\DOT NET\Csharp\console\Table of 2 using loop\Table of 2 using loop\obj\Debug\Table of 2 using loop.pdb

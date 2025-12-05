@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\String Length Example\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0BA1498-5402-475D-B224-B75735DA4DAC}|String Length Example\\String Length Example.csproj|e:\\dot net\\csharp\\console\\string length example\\string length example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0BA1498-5402-475D-B224-B75735DA4DAC}|String Length Example\\String Length Example.csproj|solutionrelative:string length example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\String Length Example\\String Length Example\\Program.cs",
+              "RelativeDocumentMoniker": "String Length Example\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\String Length Example\\String Length Example\\Program.cs",
+              "RelativeToolTip": "String Length Example\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T17:55:13.831Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

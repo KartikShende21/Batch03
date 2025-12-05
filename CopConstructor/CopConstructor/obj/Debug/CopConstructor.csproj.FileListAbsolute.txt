@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\CopConstructor\CopConstructor\bin\Debug\CopConstructor.exe.config
+C:\Users\Pooja\source\repos\CopConstructor\CopConstructor\bin\Debug\CopConstructor.exe
+C:\Users\Pooja\source\repos\CopConstructor\CopConstructor\bin\Debug\CopConstructor.pdb
+C:\Users\Pooja\source\repos\CopConstructor\CopConstructor\obj\Debug\CopConstructor.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\CopConstructor\CopConstructor\obj\Debug\CopConstructor.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\CopConstructor\CopConstructor\obj\Debug\CopConstructor.exe
+C:\Users\Pooja\source\repos\CopConstructor\CopConstructor\obj\Debug\CopConstructor.pdb

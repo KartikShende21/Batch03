@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|d:\\dot net\\c#\\console\\calculator\\hirachical\\hirachical\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|solutionrelative:hirachical\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|d:\\dot net\\c#\\console\\calculator\\hirachical\\hirachical\\c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|solutionrelative:hirachical\\c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|d:\\dot net\\c#\\console\\calculator\\hirachical\\hirachical\\a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|solutionrelative:hirachical\\a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|d:\\dot net\\c#\\console\\calculator\\hirachical\\hirachical\\b.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|solutionrelative:hirachical\\b.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|d:\\dot net\\c#\\console\\calculator\\hirachical\\hirachical\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|solutionrelative:hirachical\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|d:\\dot net\\c#\\console\\calculator\\hirachical\\hirachical\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|solutionrelative:hirachical\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|d:\\dot net\\c#\\console\\calculator\\hirachical\\hirachical\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012259CD-6B75-4932-8BE6-BC9F4B07B513}|hirachical\\hirachical.csproj|solutionrelative:hirachical\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dog.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\dog.cs",
+              "RelativeDocumentMoniker": "hirachical\\dog.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\dog.cs",
+              "RelativeToolTip": "hirachical\\dog.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:47:21.529Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "C.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\C.cs",
+              "RelativeDocumentMoniker": "hirachical\\C.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\C.cs",
+              "RelativeToolTip": "hirachical\\C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T09:00:41.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "B.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\B.cs",
+              "RelativeDocumentMoniker": "hirachical\\B.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\B.cs",
+              "RelativeToolTip": "hirachical\\B.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:59:43.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "A.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\A.cs",
+              "RelativeDocumentMoniker": "hirachical\\A.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\A.cs",
+              "RelativeToolTip": "hirachical\\A.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:58:42.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "cat.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\cat.cs",
+              "RelativeDocumentMoniker": "hirachical\\cat.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\cat.cs",
+              "RelativeToolTip": "hirachical\\cat.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:48:09.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "animal.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\animal.cs",
+              "RelativeDocumentMoniker": "hirachical\\animal.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\animal.cs",
+              "RelativeToolTip": "hirachical\\animal.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:46:39.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\Program.cs",
+              "RelativeDocumentMoniker": "hirachical\\Program.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\hirachical\\hirachical\\Program.cs*",
+              "RelativeToolTip": "hirachical\\Program.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T08:45:40.489Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

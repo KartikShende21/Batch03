@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\data\\liquorshopdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\data\\liquorshopdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\models\\domain\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\models\\domain\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\models\\viewmodel\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\models\\viewmodel\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\migrations\\liquorshopdbmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\migrations\\liquorshopdbmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\models\\viewmodel\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\models\\viewmodel\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\models\\domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\models\\domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\views\\productdetails\\beer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\views\\productdetails\\beer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|c:\\users\\pooja\\source\\repos\\liquereshop\\liquereshop\\controllers\\productcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE793B50-2BDA-4F54-87E8-1B3AF27D16B8}|LiquereShop\\LiquereShop.csproj|solutionrelative:liquereshop\\controllers\\productcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LiquereShop\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LiquereShop\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T14:39:46.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "LiquereShop\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "LiquereShop\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T14:39:05.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "LiquereShop\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "LiquereShop\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T14:39:03.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Program.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Program.cs",
+              "RelativeToolTip": "LiquereShop\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T14:38:39.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\appsettings.json",
+              "RelativeDocumentMoniker": "LiquereShop\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\appsettings.json",
+              "RelativeToolTip": "LiquereShop\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2116-06-27T10:02:42.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LiquorShopDbModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Migrations\\LiquorShopDbModelSnapshot.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Migrations\\LiquorShopDbModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Migrations\\LiquorShopDbModelSnapshot.cs",
+              "RelativeToolTip": "LiquereShop\\Migrations\\LiquorShopDbModelSnapshot.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:02:21.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Controllers\\UserController.cs",
+              "RelativeToolTip": "LiquereShop\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T08:12:40.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogIn.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\User\\LogIn.cshtml",
+              "RelativeDocumentMoniker": "LiquereShop\\Views\\User\\LogIn.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\User\\LogIn.cshtml",
+              "RelativeToolTip": "LiquereShop\\Views\\User\\LogIn.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T14:39:22.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LiquorShopDb.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Data\\LiquorShopDb.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Data\\LiquorShopDb.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Data\\LiquorShopDb.cs",
+              "RelativeToolTip": "LiquereShop\\Data\\LiquorShopDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:01:34.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Models\\ViewModel\\UserModel.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Models\\ViewModel\\UserModel.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Models\\ViewModel\\UserModel.cs",
+              "RelativeToolTip": "LiquereShop\\Models\\ViewModel\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:00:26.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LogInModel.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Models\\ViewModel\\LogInModel.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Models\\ViewModel\\LogInModel.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Models\\ViewModel\\LogInModel.cs",
+              "RelativeToolTip": "LiquereShop\\Models\\ViewModel\\LogInModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:00:13.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LogIn.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Models\\Domain\\LogIn.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Models\\Domain\\LogIn.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Models\\Domain\\LogIn.cs",
+              "RelativeToolTip": "LiquereShop\\Models\\Domain\\LogIn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:00:07.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LiquereShop\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LiquereShop\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T08:53:52.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Models\\Domain\\User.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Models\\Domain\\User.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Models\\Domain\\User.cs",
+              "RelativeToolTip": "LiquereShop\\Models\\Domain\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T09:59:44.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Beer.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\ProductDetails\\Beer.cshtml",
+              "RelativeDocumentMoniker": "LiquereShop\\Views\\ProductDetails\\Beer.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Views\\ProductDetails\\Beer.cshtml",
+              "RelativeToolTip": "LiquereShop\\Views\\ProductDetails\\Beer.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAIkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T09:04:02.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductCartController.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Controllers\\ProductCartController.cs",
+              "RelativeDocumentMoniker": "LiquereShop\\Controllers\\ProductCartController.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\LiquereShop\\LiquereShop\\Controllers\\ProductCartController.cs",
+              "RelativeToolTip": "LiquereShop\\Controllers\\ProductCartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T08:52:45.483Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

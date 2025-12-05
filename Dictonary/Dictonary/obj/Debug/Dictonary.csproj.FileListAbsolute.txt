@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\Dictonary\Dictonary\bin\Debug\Dictonary.exe.config
+C:\Users\Pooja\source\repos\Dictonary\Dictonary\bin\Debug\Dictonary.exe
+C:\Users\Pooja\source\repos\Dictonary\Dictonary\bin\Debug\Dictonary.pdb
+C:\Users\Pooja\source\repos\Dictonary\Dictonary\obj\Debug\Dictonary.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\Dictonary\Dictonary\obj\Debug\Dictonary.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Dictonary\Dictonary\obj\Debug\Dictonary.exe
+C:\Users\Pooja\source\repos\Dictonary\Dictonary\obj\Debug\Dictonary.pdb

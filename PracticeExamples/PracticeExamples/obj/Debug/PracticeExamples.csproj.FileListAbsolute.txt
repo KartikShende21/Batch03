@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\PracticeExamples\PracticeExamples\bin\Debug\PracticeExamples.exe.config
+E:\DOT NET\Csharp\console\PracticeExamples\PracticeExamples\bin\Debug\PracticeExamples.exe
+E:\DOT NET\Csharp\console\PracticeExamples\PracticeExamples\bin\Debug\PracticeExamples.pdb
+E:\DOT NET\Csharp\console\PracticeExamples\PracticeExamples\obj\Debug\PracticeExamples.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\PracticeExamples\PracticeExamples\obj\Debug\PracticeExamples.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\PracticeExamples\PracticeExamples\obj\Debug\PracticeExamples.exe
+E:\DOT NET\Csharp\console\PracticeExamples\PracticeExamples\obj\Debug\PracticeExamples.pdb

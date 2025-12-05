@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\CopyConstructor\CopyConstructor\bin\Debug\CopyConstructor.exe.config
+E:\DOT NET\Csharp\console\CopyConstructor\CopyConstructor\bin\Debug\CopyConstructor.exe
+E:\DOT NET\Csharp\console\CopyConstructor\CopyConstructor\bin\Debug\CopyConstructor.pdb
+E:\DOT NET\Csharp\console\CopyConstructor\CopyConstructor\obj\Debug\CopyConstructor.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\CopyConstructor\CopyConstructor\obj\Debug\CopyConstructor.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\CopyConstructor\CopyConstructor\obj\Debug\CopyConstructor.exe
+E:\DOT NET\Csharp\console\CopyConstructor\CopyConstructor\obj\Debug\CopyConstructor.pdb

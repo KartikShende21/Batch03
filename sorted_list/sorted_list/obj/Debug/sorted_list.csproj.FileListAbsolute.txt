@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\sorted_list\sorted_list\obj\Debug\sorted_list.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\sorted_list\sorted_list\obj\Debug\sorted_list.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\sorted_list\sorted_list\bin\Debug\sorted_list.exe.config
+C:\Users\Pooja\source\repos\sorted_list\sorted_list\bin\Debug\sorted_list.exe
+C:\Users\Pooja\source\repos\sorted_list\sorted_list\bin\Debug\sorted_list.pdb
+C:\Users\Pooja\source\repos\sorted_list\sorted_list\obj\Debug\sorted_list.exe
+C:\Users\Pooja\source\repos\sorted_list\sorted_list\obj\Debug\sorted_list.pdb

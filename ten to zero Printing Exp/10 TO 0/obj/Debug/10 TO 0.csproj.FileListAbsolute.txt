@@ -1,0 +1,7 @@
+D:\.NET\c#\Console\10 TO 0\10 TO 0\bin\Debug\10 TO 0.exe.config
+D:\.NET\c#\Console\10 TO 0\10 TO 0\bin\Debug\10 TO 0.exe
+D:\.NET\c#\Console\10 TO 0\10 TO 0\bin\Debug\10 TO 0.pdb
+D:\.NET\c#\Console\10 TO 0\10 TO 0\obj\Debug\10 TO 0.csproj.AssemblyReference.cache
+D:\.NET\c#\Console\10 TO 0\10 TO 0\obj\Debug\10 TO 0.csproj.CoreCompileInputs.cache
+D:\.NET\c#\Console\10 TO 0\10 TO 0\obj\Debug\10 TO 0.exe
+D:\.NET\c#\Console\10 TO 0\10 TO 0\obj\Debug\10 TO 0.pdb

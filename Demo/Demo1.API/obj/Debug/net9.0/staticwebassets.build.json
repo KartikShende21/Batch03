@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ELtHVYKRtVsGroB8p4MRUX4ADNN7Wqq1scPUbbmtozs=",
+  "Source": "Demo1.API",
+  "BasePath": "_content/Demo1.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

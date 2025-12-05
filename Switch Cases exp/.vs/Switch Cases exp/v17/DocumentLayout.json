@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\Switch Cases exp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE345DA8-40E5-4EA1-BC4D-C81CDAAEE7B9}|Switch Cases exp\\Switch Cases exp.csproj|e:\\dot net\\csharp\\console\\switch cases exp\\switch cases exp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE345DA8-40E5-4EA1-BC4D-C81CDAAEE7B9}|Switch Cases exp\\Switch Cases exp.csproj|solutionrelative:switch cases exp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\Switch Cases exp\\Switch Cases exp\\Program.cs",
+              "RelativeDocumentMoniker": "Switch Cases exp\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\Switch Cases exp\\Switch Cases exp\\Program.cs",
+              "RelativeToolTip": "Switch Cases exp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T16:11:27.624Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\Arithmatic Division using Hard core values\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3398BD-656B-47AE-83DF-83F85752FB5A}|Arithmatic Division using Hard core values\\Arithmatic Division using Hard core values.csproj|e:\\dot net\\csharp\\console\\arithmatic division using hard core values\\arithmatic division using hard core values\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB3398BD-656B-47AE-83DF-83F85752FB5A}|Arithmatic Division using Hard core values\\Arithmatic Division using Hard core values.csproj|solutionrelative:arithmatic division using hard core values\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\Arithmatic Division using Hard core values\\Arithmatic Division using Hard core values\\Program.cs",
+              "RelativeDocumentMoniker": "Arithmatic Division using Hard core values\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\Arithmatic Division using Hard core values\\Arithmatic Division using Hard core values\\Program.cs",
+              "RelativeToolTip": "Arithmatic Division using Hard core values\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T14:48:59.875Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|c:\\users\\pooja\\source\\repos\\beershoppe\\beershoppe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|solutionrelative:beershoppe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|c:\\users\\pooja\\source\\repos\\beershoppe\\beershoppe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|solutionrelative:beershoppe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|c:\\users\\pooja\\source\\repos\\beershoppe\\beershoppe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|solutionrelative:beershoppe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|c:\\users\\pooja\\source\\repos\\beershoppe\\beershoppe\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|solutionrelative:beershoppe\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|c:\\users\\pooja\\source\\repos\\beershoppe\\beershoppe\\models\\beer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|solutionrelative:beershoppe\\models\\beer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|c:\\users\\pooja\\source\\repos\\beershoppe\\beershoppe\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|solutionrelative:beershoppe\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|c:\\users\\pooja\\source\\repos\\beershoppe\\beershoppe\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|solutionrelative:beershoppe\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|c:\\users\\pooja\\source\\repos\\beershoppe\\beershoppe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F4E99AA-1BA4-4654-9438-2C920961A7E1}|BeerShoppe\\BeerShoppe.csproj|solutionrelative:beershoppe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BeerShoppe\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BeerShoppe\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T08:09:13.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BeerShoppe\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BeerShoppe\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T08:08:55.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Program.cs",
+              "RelativeDocumentMoniker": "BeerShoppe\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Program.cs",
+              "RelativeToolTip": "BeerShoppe\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T18:35:38.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BeerShoppe\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BeerShoppe\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T18:31:47.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\appsettings.json",
+              "RelativeDocumentMoniker": "BeerShoppe\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\appsettings.json",
+              "RelativeToolTip": "BeerShoppe\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-18T18:27:57.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "BeerShoppe\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Models\\Order.cs",
+              "RelativeToolTip": "BeerShoppe\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T18:16:55.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "BeerShoppe\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Models\\Customer.cs",
+              "RelativeToolTip": "BeerShoppe\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T18:16:28.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Beer.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Models\\Beer.cs",
+              "RelativeDocumentMoniker": "BeerShoppe\\Models\\Beer.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\BeerShoppe\\BeerShoppe\\Models\\Beer.cs",
+              "RelativeToolTip": "BeerShoppe\\Models\\Beer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T18:16:04.754Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\CreateFileExample\CreateFileExample\bin\Debug\CreateFileExample.exe.config
+C:\Users\Pooja\source\repos\CreateFileExample\CreateFileExample\bin\Debug\CreateFileExample.exe
+C:\Users\Pooja\source\repos\CreateFileExample\CreateFileExample\bin\Debug\CreateFileExample.pdb
+C:\Users\Pooja\source\repos\CreateFileExample\CreateFileExample\obj\Debug\CreateFileExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\CreateFileExample\CreateFileExample\obj\Debug\CreateFileExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\CreateFileExample\CreateFileExample\obj\Debug\CreateFileExample.exe
+C:\Users\Pooja\source\repos\CreateFileExample\CreateFileExample\obj\Debug\CreateFileExample.pdb

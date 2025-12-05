@@ -1,0 +1,15 @@
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\bin\Debug\net9.0\Demo.DataAccessLayer.deps.json
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\bin\Debug\net9.0\Demo.DataAccessLayer.dll
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\bin\Debug\net9.0\Demo.DataAccessLayer.pdb
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\Demo.DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\Demo.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\Demo.DataAccessLayer.AssemblyInfo.cs
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\Demo.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\Demo.DataAccessLayer.dll
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\refint\Demo.DataAccessLayer.dll
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\Demo.DataAccessLayer.pdb
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\ref\Demo.DataAccessLayer.dll
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\bin\Debug\net9.0\Demo.BussineesLayer.dll
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\bin\Debug\net9.0\Demo.BussineesLayer.pdb
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\Demo.DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\Demo\Demo.DataAccessLayer\obj\Debug\net9.0\Demo.Dat.74252ABF.Up2Date

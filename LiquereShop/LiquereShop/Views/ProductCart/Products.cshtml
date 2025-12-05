@@ -1,0 +1,195 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquor Shop Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #8b0000, #330000);
+            color: #fff;
+        }
+
+
+        header {
+            background: #330000;
+            padding: 20px;
+            text-align: center;
+            color: #ffcc00;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .welcome {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 28px;
+        }
+
+        .categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .category {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            width: 200px;
+            text-align: center;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+            .category:hover {
+                transform: scale(1.05);
+                background: #ff9900;
+                color: #000;
+            }
+
+            .category a {
+                text-decoration: none;
+                color: inherit;
+                font-size: 18px;
+                font-weight: bold;
+            }
+
+        .action-buttons {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .action-buttons {
+            display: flex; /* Aligns buttons in a row */
+            gap: 15px; /* Space between buttons */
+            justify-content: center; /* Centers the buttons horizontally */
+            margin-top: 20px; /* Adds space above the buttons */
+        }
+
+            .action-buttons a {
+                display: inline-block;
+                padding: 10px 20px; /* Adds space inside the buttons */
+                font-size: 16px; /* Increases text size */
+                font-weight: 600; /* Makes the text bold */
+                text-align: center; /* Centers text within the button */
+                text-decoration: none; /* Removes underline */
+                color: #ffffff; /* Text color */
+                background-color: #007bff; /* Button background color */
+                border-radius: 5px; /* Rounds button corners */
+                transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth hover and active effects */
+            }
+
+                .action-buttons a:hover {
+                    background-color: #0056b3; /* Darker shade for hover */
+                    transform: scale(1.05); /* Slight zoom effect on hover */
+                }
+
+                .action-buttons a:active {
+                    background-color: #003d80; /* Even darker shade for active state */
+                    transform: scale(0.98); /* Shrinks slightly when clicked */
+                }
+
+
+            .action-buttons button {
+                background: #ffcc00;
+                color: #000;
+                font-size: 16px;
+                font-weight: bold;
+                padding: 10px 20px;
+                margin: 5px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                transition: background 0.3s;
+            }
+
+                .action-buttons button:hover {
+                    background: #ff9900;
+                }
+
+        footer {
+            background: #330000;
+            color: #ffcc00;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+     
+    </style>
+</head>
+<body>
+    <header>
+        Welcome to the Liquor Shop
+    </header>
+
+    <div class="container">
+        <div class="welcome">
+            <b> <i>Explore Our Exclusive Collection of Liquors </i></b>
+        </div>
+
+        <div class="categories">
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Whiskey" class="text-white">Whiskey</a>
+            </div>
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Wine" class="text-white">Wine</a>
+            </div>
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Beer" class="text-white">Beer</a>
+            </div>
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Cocktail" class="text-white">Cocktails</a>
+            </div><br />
+
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Mocktail" class="text-white">Mocktail</a>
+            </div>
+
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Rum" class="text-white">Rum</a>
+            </div>
+
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Vodka" class="text-white">Vodka</a>
+            </div><br />
+
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Tequila" class="text-white">Tequila</a>
+            </div>
+
+            <div class="category">
+                <a asp-area="" asp-controller="ProductDetails" asp-action="Cognac" class="text-white">Cognac</a>
+            </div>
+
+            @* <div class="category"> *@
+            @*     <a asp-area="" asp-controller="ProductDetails" asp-action="Gin" class="text-white">Gin</a> *@
+            @* </div> *@
+        </div>
+       
+
+    </div>
+
+    <footer>
+        &copy; 2025 Liquor Shop. All rights reserved.
+    </footer>
+</body>
+</html>
+
+
+

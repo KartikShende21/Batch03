@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\ITBOOSTUP.ClientAdmin.Api.props" />
+</Project>

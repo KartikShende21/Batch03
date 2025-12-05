@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\hirachical\hirachical\bin\Debug\hirachical.exe.config
+D:\Dot Net\c#\console\Calculator\hirachical\hirachical\bin\Debug\hirachical.exe
+D:\Dot Net\c#\console\Calculator\hirachical\hirachical\bin\Debug\hirachical.pdb
+D:\Dot Net\c#\console\Calculator\hirachical\hirachical\obj\Debug\hirachical.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\hirachical\hirachical\obj\Debug\hirachical.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\hirachical\hirachical\obj\Debug\hirachical.exe
+D:\Dot Net\c#\console\Calculator\hirachical\hirachical\obj\Debug\hirachical.pdb

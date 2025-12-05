@@ -1,0 +1,7 @@
+C:\Users\Pornima\Documents\Desktop\c#class\multiclass delegate\multiclass delegate\bin\Debug\multiclass delegate.exe.config
+C:\Users\Pornima\Documents\Desktop\c#class\multiclass delegate\multiclass delegate\bin\Debug\multiclass delegate.exe
+C:\Users\Pornima\Documents\Desktop\c#class\multiclass delegate\multiclass delegate\bin\Debug\multiclass delegate.pdb
+C:\Users\Pornima\Documents\Desktop\c#class\multiclass delegate\multiclass delegate\obj\Debug\multiclass delegate.csproj.AssemblyReference.cache
+C:\Users\Pornima\Documents\Desktop\c#class\multiclass delegate\multiclass delegate\obj\Debug\multiclass delegate.csproj.CoreCompileInputs.cache
+C:\Users\Pornima\Documents\Desktop\c#class\multiclass delegate\multiclass delegate\obj\Debug\multiclass delegate.exe
+C:\Users\Pornima\Documents\Desktop\c#class\multiclass delegate\multiclass delegate\obj\Debug\multiclass delegate.pdb

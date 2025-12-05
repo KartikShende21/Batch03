@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\GetFileDetails\GetFileDetails\bin\Debug\GetFileDetails.exe.config
+E:\DOT NET\Csharp\console\GetFileDetails\GetFileDetails\bin\Debug\GetFileDetails.exe
+E:\DOT NET\Csharp\console\GetFileDetails\GetFileDetails\bin\Debug\GetFileDetails.pdb
+E:\DOT NET\Csharp\console\GetFileDetails\GetFileDetails\obj\Debug\GetFileDetails.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\GetFileDetails\GetFileDetails\obj\Debug\GetFileDetails.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\GetFileDetails\GetFileDetails\obj\Debug\GetFileDetails.exe
+E:\DOT NET\Csharp\console\GetFileDetails\GetFileDetails\obj\Debug\GetFileDetails.pdb

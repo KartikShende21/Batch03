@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\for\for\bin\Debug\@for.exe.config
+D:\Dot Net\c#\console\Calculator\for\for\bin\Debug\@for.exe
+D:\Dot Net\c#\console\Calculator\for\for\bin\Debug\@for.pdb
+D:\Dot Net\c#\console\Calculator\for\for\obj\Debug\for.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\for\for\obj\Debug\for.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\for\for\obj\Debug\@for.exe
+D:\Dot Net\c#\console\Calculator\for\for\obj\Debug\@for.pdb

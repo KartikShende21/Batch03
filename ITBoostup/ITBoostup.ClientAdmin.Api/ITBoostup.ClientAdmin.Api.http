@@ -1,0 +1,6 @@
+@ITBoostup.ClientAdmin.Api_HostAddress = http://localhost:5143
+
+GET {{ITBoostup.ClientAdmin.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

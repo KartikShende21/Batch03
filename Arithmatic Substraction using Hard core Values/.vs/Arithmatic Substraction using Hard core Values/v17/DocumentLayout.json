@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\Csharp\\console\\Arithmatic Substraction using Hard core Values\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02D64BD0-4B31-4CDC-9135-AB4B980E31E1}|Arithmatic Substraction using Hard core Values\\Arithmatic Substraction using Hard core Values.csproj|e:\\dot net\\csharp\\console\\arithmatic substraction using hard core values\\arithmatic substraction using hard core values\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02D64BD0-4B31-4CDC-9135-AB4B980E31E1}|Arithmatic Substraction using Hard core Values\\Arithmatic Substraction using Hard core Values.csproj|solutionrelative:arithmatic substraction using hard core values\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DOT NET\\Csharp\\console\\Arithmatic Substraction using Hard core Values\\Arithmatic Substraction using Hard core Values\\Program.cs",
+              "RelativeDocumentMoniker": "Arithmatic Substraction using Hard core Values\\Program.cs",
+              "ToolTip": "E:\\DOT NET\\Csharp\\console\\Arithmatic Substraction using Hard core Values\\Arithmatic Substraction using Hard core Values\\Program.cs",
+              "RelativeToolTip": "Arithmatic Substraction using Hard core Values\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T14:44:00.182Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

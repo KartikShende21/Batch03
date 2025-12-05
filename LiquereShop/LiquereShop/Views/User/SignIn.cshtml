@@ -1,0 +1,140 @@
+﻿@model LiquereShop.Models.ViewModel.UserModel
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquor Shop Sign Up</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #8b0000, #330000);
+            color: #fff;
+        }
+
+        header {
+            background: #330000;
+            padding: 20px;
+            text-align: center;
+            color: #ffcc00;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .signup-box {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            max-width: 400px;
+            width: 100%;
+        }
+
+            .signup-box h2 {
+                text-align: center;
+                color: #ffcc00;
+                margin-bottom: 20px;
+            }
+
+            .signup-box label {
+                display: block;
+                margin-bottom: 8px;
+                font-weight: bold;
+            }
+
+            .signup-box input[type="text"],
+            .signup-box input[type="email"],
+            .signup-box input[type="password"],
+            .signup-box input[type="tel"] {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 20px;
+                border: none;
+                border-radius: 5px;
+                background: #f4f4f4;
+            }
+
+            .signup-box button {
+                width: 100%;
+                padding: 10px;
+                background: #ffcc00;
+                border: none;
+                border-radius: 5px;
+                color: #000;
+                font-weight: bold;
+                font-size: 16px;
+                cursor: pointer;
+                transition: background 0.3s;
+            }
+
+                .signup-box button:hover {
+                    background: #ff9900;
+                }
+
+            .signup-box .footer {
+                text-align: center;
+                margin-top: 15px;
+            }
+
+                .signup-box .footer a {
+                    color: #ffcc00;
+                    text-decoration: none;
+                }
+
+                    .signup-box .footer a:hover {
+                        color: #ff9900;
+                    }
+    </style>
+</head>
+<body>
+    <header>
+        Liquor Shop - Sign Up
+    </header>
+
+    <div class="container">
+        <div class="signup-box">
+            <form method="post">
+            <h2>Create Your Account</h2>
+  
+                <label for="firstName">First Name</label>
+                <input type="text" id="FirstName" name="FirstName" placeholder="Enter your first name">
+
+                <label for="lastName">Last Name</label>
+                <input type="text" id="LastName" name="LastName" placeholder="Enter your last name">
+
+                <label for="email">Email</label>
+                <input type="email" id="Email" name="Email" placeholder="Enter your email">
+
+                <label for="password">Password</label>
+                <input type="password" id="Password" name="Password" placeholder="Enter your password">
+
+                <label for="phoneNumber">Phone Number</label>
+                <input type="tel" id="PhoneNumber" name="phoneNumber" placeholder="Enter your phone number">
+
+                <button type="submit" class="btn">Sign Up</button>
+            </form>
+            
+            <div class="footer">
+                <p>
+                    Already have an account? <a asp-area="" asp-controller="User" asp-action="LogIn" class="text-white">LogIn Here</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

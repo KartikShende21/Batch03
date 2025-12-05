@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\getfiless\getfiless\obj\Debug\getfiless.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\getfiless\getfiless\obj\Debug\getfiless.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\getfiless\getfiless\bin\Debug\getfiless.exe.config
+D:\Dot Net\c#\console\Calculator\getfiless\getfiless\bin\Debug\getfiless.exe
+D:\Dot Net\c#\console\Calculator\getfiless\getfiless\bin\Debug\getfiless.pdb
+D:\Dot Net\c#\console\Calculator\getfiless\getfiless\obj\Debug\getfiless.exe
+D:\Dot Net\c#\console\Calculator\getfiless\getfiless\obj\Debug\getfiless.pdb

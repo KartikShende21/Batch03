@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\addNo\addNo\bin\Debug\addNo.exe.config
+C:\Users\Pooja\source\repos\addNo\addNo\bin\Debug\addNo.exe
+C:\Users\Pooja\source\repos\addNo\addNo\bin\Debug\addNo.pdb
+C:\Users\Pooja\source\repos\addNo\addNo\obj\Debug\addNo.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\addNo\addNo\obj\Debug\addNo.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\addNo\addNo\obj\Debug\addNo.exe
+C:\Users\Pooja\source\repos\addNo\addNo\obj\Debug\addNo.pdb

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\source\\repos\\overridinhg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64DE6287-88B9-4878-A364-3F850E4FA625}|overridinhg\\overridinhg.csproj|c:\\users\\pooja\\source\\repos\\overridinhg\\overridinhg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64DE6287-88B9-4878-A364-3F850E4FA625}|overridinhg\\overridinhg.csproj|solutionrelative:overridinhg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DE6287-88B9-4878-A364-3F850E4FA625}|overridinhg\\overridinhg.csproj|c:\\users\\pooja\\source\\repos\\overridinhg\\overridinhg\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64DE6287-88B9-4878-A364-3F850E4FA625}|overridinhg\\overridinhg.csproj|solutionrelative:overridinhg\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fruit.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\overridinhg\\overridinhg\\fruit.cs",
+              "RelativeDocumentMoniker": "overridinhg\\fruit.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\overridinhg\\overridinhg\\fruit.cs",
+              "RelativeToolTip": "overridinhg\\fruit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T09:06:16.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\source\\repos\\overridinhg\\overridinhg\\Program.cs",
+              "RelativeDocumentMoniker": "overridinhg\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\source\\repos\\overridinhg\\overridinhg\\Program.cs*",
+              "RelativeToolTip": "overridinhg\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T09:05:41.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

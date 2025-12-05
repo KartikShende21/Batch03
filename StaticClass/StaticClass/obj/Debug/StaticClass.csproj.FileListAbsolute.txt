@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\StaticClass\StaticClass\bin\Debug\StaticClass.exe.config
+E:\DOT NET\Csharp\console\StaticClass\StaticClass\bin\Debug\StaticClass.exe
+E:\DOT NET\Csharp\console\StaticClass\StaticClass\bin\Debug\StaticClass.pdb
+E:\DOT NET\Csharp\console\StaticClass\StaticClass\obj\Debug\StaticClass.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\StaticClass\StaticClass\obj\Debug\StaticClass.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\StaticClass\StaticClass\obj\Debug\StaticClass.exe
+E:\DOT NET\Csharp\console\StaticClass\StaticClass\obj\Debug\StaticClass.pdb

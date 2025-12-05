@@ -1,0 +1,11 @@
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\bin\Debug\FileManegemrntLog.exe.config
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\bin\Debug\FileManegemrntLog.exe
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\bin\Debug\FileManegemrntLog.pdb
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\bin\Debug\Logger.dll
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\bin\Debug\Logger.pdb
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\obj\Debug\FileManegemrntLog.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\obj\Debug\FileManegemrntLog.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\obj\Debug\FileMane.9E3544D2.Up2Date
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\obj\Debug\FileManegemrntLog.exe
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\obj\Debug\FileManegemrntLog.pdb
+C:\Users\Pooja\source\repos\FileManegemrntLog\FileManegemrntLog\obj\Debug\FileManegemrntLog.exe.config

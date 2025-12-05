@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\oddeven\oddeven\bin\Debug\oddeven.exe.config
+C:\Users\Pooja\source\repos\oddeven\oddeven\bin\Debug\oddeven.exe
+C:\Users\Pooja\source\repos\oddeven\oddeven\bin\Debug\oddeven.pdb
+C:\Users\Pooja\source\repos\oddeven\oddeven\obj\Debug\oddeven.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\oddeven\oddeven\obj\Debug\oddeven.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\oddeven\oddeven\obj\Debug\oddeven.exe
+C:\Users\Pooja\source\repos\oddeven\oddeven\obj\Debug\oddeven.pdb

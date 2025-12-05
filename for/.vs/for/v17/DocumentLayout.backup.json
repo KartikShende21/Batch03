@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot Net\\c#\\console\\Calculator\\for\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{137F1B94-12D5-47AD-9B41-BAB986520490}|for\\for.csproj|d:\\dot net\\c#\\console\\calculator\\for\\for\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137F1B94-12D5-47AD-9B41-BAB986520490}|for\\for.csproj|solutionrelative:for\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot Net\\c#\\console\\Calculator\\for\\for\\Program.cs",
+              "RelativeDocumentMoniker": "for\\Program.cs",
+              "ToolTip": "D:\\Dot Net\\c#\\console\\Calculator\\for\\for\\Program.cs",
+              "RelativeToolTip": "for\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwBQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T10:14:57.331Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

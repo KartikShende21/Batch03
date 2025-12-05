@@ -1,0 +1,7 @@
+D:\Dot Net\c#\console\Calculator\Arthmetic oprators\Arthmetic oprators\obj\Debug\Arthmetic oprators.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\Arthmetic oprators\Arthmetic oprators\obj\Debug\Arthmetic oprators.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\Arthmetic oprators\Arthmetic oprators\bin\Debug\Arthmetic oprators.exe.config
+D:\Dot Net\c#\console\Calculator\Arthmetic oprators\Arthmetic oprators\bin\Debug\Arthmetic oprators.exe
+D:\Dot Net\c#\console\Calculator\Arthmetic oprators\Arthmetic oprators\bin\Debug\Arthmetic oprators.pdb
+D:\Dot Net\c#\console\Calculator\Arthmetic oprators\Arthmetic oprators\obj\Debug\Arthmetic oprators.exe
+D:\Dot Net\c#\console\Calculator\Arthmetic oprators\Arthmetic oprators\obj\Debug\Arthmetic oprators.pdb

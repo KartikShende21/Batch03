@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET\\c#\\Console\\ArrayList 8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67E2AA2E-90FD-45EF-B6C7-FBC16528A46B}|ArrayList 8\\ArrayList 8.csproj|d:\\.net\\c#\\console\\arraylist 8\\arraylist 8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E2AA2E-90FD-45EF-B6C7-FBC16528A46B}|ArrayList 8\\ArrayList 8.csproj|solutionrelative:arraylist 8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.NET\\c#\\Console\\ArrayList 8\\ArrayList 8\\Program.cs",
+              "RelativeDocumentMoniker": "ArrayList 8\\Program.cs",
+              "ToolTip": "D:\\.NET\\c#\\Console\\ArrayList 8\\ArrayList 8\\Program.cs",
+              "RelativeToolTip": "ArrayList 8\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T17:40:12.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

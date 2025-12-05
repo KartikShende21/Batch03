@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\aretmatic\aretmatic\bin\Debug\aretmatic.exe.config
+C:\Users\Pooja\source\repos\aretmatic\aretmatic\bin\Debug\aretmatic.exe
+C:\Users\Pooja\source\repos\aretmatic\aretmatic\bin\Debug\aretmatic.pdb
+C:\Users\Pooja\source\repos\aretmatic\aretmatic\obj\Debug\arethmatic.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\aretmatic\aretmatic\obj\Debug\arethmatic.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\aretmatic\aretmatic\obj\Debug\aretmatic.exe
+C:\Users\Pooja\source\repos\aretmatic\aretmatic\obj\Debug\aretmatic.pdb

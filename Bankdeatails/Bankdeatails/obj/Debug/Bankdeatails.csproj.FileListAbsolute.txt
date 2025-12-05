@@ -1,0 +1,6 @@
+D:\Dot Net\c#\console\Calculator\Bankdeatails\Bankdeatails\bin\Debug\Bankdeatails.dll
+D:\Dot Net\c#\console\Calculator\Bankdeatails\Bankdeatails\bin\Debug\Bankdeatails.pdb
+D:\Dot Net\c#\console\Calculator\Bankdeatails\Bankdeatails\obj\Debug\Bankdeatails.csproj.AssemblyReference.cache
+D:\Dot Net\c#\console\Calculator\Bankdeatails\Bankdeatails\obj\Debug\Bankdeatails.csproj.CoreCompileInputs.cache
+D:\Dot Net\c#\console\Calculator\Bankdeatails\Bankdeatails\obj\Debug\Bankdeatails.dll
+D:\Dot Net\c#\console\Calculator\Bankdeatails\Bankdeatails\obj\Debug\Bankdeatails.pdb

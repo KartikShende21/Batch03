@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\DirectoryExample\DirectoryExample\bin\Debug\DirectoryExample.exe.config
+C:\Users\Pooja\source\repos\DirectoryExample\DirectoryExample\bin\Debug\DirectoryExample.exe
+C:\Users\Pooja\source\repos\DirectoryExample\DirectoryExample\bin\Debug\DirectoryExample.pdb
+C:\Users\Pooja\source\repos\DirectoryExample\DirectoryExample\obj\Debug\DirectoryExample.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\DirectoryExample\DirectoryExample\obj\Debug\DirectoryExample.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\DirectoryExample\DirectoryExample\obj\Debug\DirectoryExample.exe
+C:\Users\Pooja\source\repos\DirectoryExample\DirectoryExample\obj\Debug\DirectoryExample.pdb

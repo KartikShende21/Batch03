@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\static_constructor\static_constructor\bin\Debug\static_constructor.exe.config
+C:\Users\Pooja\source\repos\static_constructor\static_constructor\bin\Debug\static_constructor.exe
+C:\Users\Pooja\source\repos\static_constructor\static_constructor\bin\Debug\static_constructor.pdb
+C:\Users\Pooja\source\repos\static_constructor\static_constructor\obj\Debug\static_constructor.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\static_constructor\static_constructor\obj\Debug\static_constructor.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\static_constructor\static_constructor\obj\Debug\static_constructor.exe
+C:\Users\Pooja\source\repos\static_constructor\static_constructor\obj\Debug\static_constructor.pdb

@@ -1,0 +1,7 @@
+D:\.NET\c#\Console\Stack 5\Stack 5\bin\Debug\Stack 5.exe.config
+D:\.NET\c#\Console\Stack 5\Stack 5\bin\Debug\Stack 5.exe
+D:\.NET\c#\Console\Stack 5\Stack 5\bin\Debug\Stack 5.pdb
+D:\.NET\c#\Console\Stack 5\Stack 5\obj\Debug\Stack 5.csproj.AssemblyReference.cache
+D:\.NET\c#\Console\Stack 5\Stack 5\obj\Debug\Stack 5.csproj.CoreCompileInputs.cache
+D:\.NET\c#\Console\Stack 5\Stack 5\obj\Debug\Stack 5.exe
+D:\.NET\c#\Console\Stack 5\Stack 5\obj\Debug\Stack 5.pdb

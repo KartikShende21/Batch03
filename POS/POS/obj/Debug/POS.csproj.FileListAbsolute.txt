@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\POS\POS\bin\Debug\POS.exe.config
+E:\DOT NET\Csharp\console\POS\POS\bin\Debug\POS.exe
+E:\DOT NET\Csharp\console\POS\POS\bin\Debug\POS.pdb
+E:\DOT NET\Csharp\console\POS\POS\obj\Debug\POS.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\POS\POS\obj\Debug\POS.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\POS\POS\obj\Debug\POS.exe
+E:\DOT NET\Csharp\console\POS\POS\obj\Debug\POS.pdb

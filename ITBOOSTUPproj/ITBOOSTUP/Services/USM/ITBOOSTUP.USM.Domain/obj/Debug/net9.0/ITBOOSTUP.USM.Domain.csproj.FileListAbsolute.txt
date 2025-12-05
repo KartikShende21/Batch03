@@ -1,0 +1,11 @@
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\bin\Debug\net9.0\ITBOOSTUP.USM.Domain.deps.json
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\bin\Debug\net9.0\ITBOOSTUP.USM.Domain.dll
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\bin\Debug\net9.0\ITBOOSTUP.USM.Domain.pdb
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\obj\Debug\net9.0\ITBOOSTUP.USM.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\obj\Debug\net9.0\ITBOOSTUP.USM.Domain.AssemblyInfoInputs.cache
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\obj\Debug\net9.0\ITBOOSTUP.USM.Domain.AssemblyInfo.cs
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\obj\Debug\net9.0\ITBOOSTUP.USM.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\obj\Debug\net9.0\ITBOOSTUP.USM.Domain.dll
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\obj\Debug\net9.0\refint\ITBOOSTUP.USM.Domain.dll
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\obj\Debug\net9.0\ITBOOSTUP.USM.Domain.pdb
+C:\Users\Pooja\source\repos\ITBOOSTUPproj\ITBOOSTUP\Services\USM\ITBOOSTUP.USM.Domain\obj\Debug\net9.0\ref\ITBOOSTUP.USM.Domain.dll

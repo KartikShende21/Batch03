@@ -1,0 +1,7 @@
+C:\Users\Pooja\source\repos\String Rev Foreach exp\String Rev Foreach exp\bin\Debug\String Rev Foreach exp.exe.config
+C:\Users\Pooja\source\repos\String Rev Foreach exp\String Rev Foreach exp\bin\Debug\String Rev Foreach exp.exe
+C:\Users\Pooja\source\repos\String Rev Foreach exp\String Rev Foreach exp\bin\Debug\String Rev Foreach exp.pdb
+C:\Users\Pooja\source\repos\String Rev Foreach exp\String Rev Foreach exp\obj\Debug\String Rev Foreach exp.csproj.AssemblyReference.cache
+C:\Users\Pooja\source\repos\String Rev Foreach exp\String Rev Foreach exp\obj\Debug\String Rev Foreach exp.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\source\repos\String Rev Foreach exp\String Rev Foreach exp\obj\Debug\String Rev Foreach exp.exe
+C:\Users\Pooja\source\repos\String Rev Foreach exp\String Rev Foreach exp\obj\Debug\String Rev Foreach exp.pdb

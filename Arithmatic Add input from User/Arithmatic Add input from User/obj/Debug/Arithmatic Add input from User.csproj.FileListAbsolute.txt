@@ -1,0 +1,7 @@
+E:\DOT NET\Csharp\console\Arithmatic Add input from User\Arithmatic Add input from User\bin\Debug\Arithmatic Add input from User.exe.config
+E:\DOT NET\Csharp\console\Arithmatic Add input from User\Arithmatic Add input from User\bin\Debug\Arithmatic Add input from User.exe
+E:\DOT NET\Csharp\console\Arithmatic Add input from User\Arithmatic Add input from User\bin\Debug\Arithmatic Add input from User.pdb
+E:\DOT NET\Csharp\console\Arithmatic Add input from User\Arithmatic Add input from User\obj\Debug\Arithmatic Add input from User.csproj.AssemblyReference.cache
+E:\DOT NET\Csharp\console\Arithmatic Add input from User\Arithmatic Add input from User\obj\Debug\Arithmatic Add input from User.csproj.CoreCompileInputs.cache
+E:\DOT NET\Csharp\console\Arithmatic Add input from User\Arithmatic Add input from User\obj\Debug\Arithmatic Add input from User.exe
+E:\DOT NET\Csharp\console\Arithmatic Add input from User\Arithmatic Add input from User\obj\Debug\Arithmatic Add input from User.pdb

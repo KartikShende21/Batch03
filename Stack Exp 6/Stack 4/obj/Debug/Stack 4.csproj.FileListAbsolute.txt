@@ -1,0 +1,7 @@
+D:\.NET\c#\Console\Stack 4\Stack 4\bin\Debug\Stack 4.exe.config
+D:\.NET\c#\Console\Stack 4\Stack 4\bin\Debug\Stack 4.exe
+D:\.NET\c#\Console\Stack 4\Stack 4\bin\Debug\Stack 4.pdb
+D:\.NET\c#\Console\Stack 4\Stack 4\obj\Debug\Stack 4.csproj.AssemblyReference.cache
+D:\.NET\c#\Console\Stack 4\Stack 4\obj\Debug\Stack 4.csproj.CoreCompileInputs.cache
+D:\.NET\c#\Console\Stack 4\Stack 4\obj\Debug\Stack 4.exe
+D:\.NET\c#\Console\Stack 4\Stack 4\obj\Debug\Stack 4.pdb
